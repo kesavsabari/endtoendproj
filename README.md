@@ -45,16 +45,6 @@ uvicorn main:app --reload
 Then open http://127.0.0.1:8000 in your browser, type a topic, and click
 Generate.
 
-## Run the machine-learning experiment
-
-```
-python ml/data/generate_data.py   # 1. build the dataset (uses the Groq key)
-python ml/baseline.py             # 2. train + evaluate the baseline
-python ml/train.py                # 3. train the MLP
-python ml/eval.py                 # 4. confusion matrix + per-class report
-python ml/train_lstm.py           # optional: train + evaluate the LSTM
-```
-
 ## Results
 
 | Model | Reads word order? | Test accuracy |

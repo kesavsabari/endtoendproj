@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+ml/checkpoints/
+ml/data/topics.jsonl
+ml/baseline.joblib

@@ -1,0 +1,144 @@
+:root {
+  --bg: #f3eee5;          /* warm parchment */
+  --bg-soft: #ece6d8;     /* slightly darker cream */
+  --card: #faf6ee;        /* lighter cream for cards */
+  --ink: #1f2a23;         /* deep forest near-black */
+  --ink-soft: #5a6a5c;    /* muted forest grey */
+  --accent: #2f4a36;      /* deep forest green */
+  --accent-soft: #4a6b50; /* lighter green */
+  --warm: #c2542d;        /* rust/coral accent */
+  --line: #d9d1c0;        /* warm beige border */
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 760px; margin: auto; padding: 64px 24px 96px; }
+
+.brand {
+  display: flex; align-items: baseline; gap: 10px; margin-bottom: 48px;
+}
+.dot {
+  width: 10px; height: 10px; border-radius: 50%;
+  background: var(--accent); display: inline-block;
+}
+.brand small { color: var(--ink-soft); font-size: 13px; letter-spacing: .04em; }
+
+h1 {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-weight: 400; font-size: 64px; line-height: 1.05;
+  margin: 0 0 12px; letter-spacing: -0.01em;
+}
+h1 em { color: var(--accent); font-style: italic; }
+.sub {
+  color: var(--ink-soft); font-size: 18px; max-width: 520px;
+  margin: 0 0 40px;
+}
+
+form {
+  display: flex; gap: 10px; margin-bottom: 16px;
+  background: var(--card); border: 1px solid var(--line);
+  border-radius: 999px; padding: 6px;
+}
+input {
+  flex: 1; padding: 14px 20px; font-size: 16px;
+  background: transparent; color: var(--ink);
+  border: none; outline: none;
+  font-family: inherit;
+}
+input::placeholder { color: #9ba299; }
+button {
+  padding: 12px 26px; font-size: 15px; font-weight: 500;
+  background: var(--accent); color: var(--card);
+  border: none; border-radius: 999px; cursor: pointer;
+  transition: background .15s ease;
+  font-family: inherit;
+}
+button:hover:not(:disabled) { background: #243a2b; }
+button:disabled { opacity: .55; cursor: default; }
+
+#status { color: var(--ink-soft); min-height: 22px; font-size: 14px;
+  margin: 8px 4px 24px; font-style: italic; }
+#status.error { color: var(--warm); font-style: normal; }
+
+.overview {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 28px 32px;
+  margin: 32px 0 8px;
+}
+.badge {
+  display: inline-block;
+  background: var(--accent);
+  color: var(--card);
+  font-size: 12px; font-weight: 500;
+  letter-spacing: .08em; text-transform: uppercase;
+  padding: 4px 12px; border-radius: 999px;
+  margin-bottom: 14px;
+}
+.overview .topic {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: 32px; line-height: 1.15; margin: 0 0 12px;
+  color: var(--ink);
+}
+.overview .desc { color: var(--ink-soft); font-size: 16px; margin: 0; }
+
+.phase {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-style: italic;
+  color: var(--warm);
+  font-size: 22px;
+  margin: 48px 0 16px;
+  display: flex; align-items: center; gap: 14px;
+}
+.phase::after {
+  content: ""; flex: 1; height: 1px; background: var(--line);
+}
+
+.session {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 24px 28px;
+  margin-bottom: 14px;
+}
+.session h3 {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-weight: 400; font-size: 24px;
+  margin: 0 0 6px; line-height: 1.2;
+}
+.session h3 .num {
+  color: var(--accent); font-style: italic; margin-right: 8px;
+}
+.meta {
+  color: var(--ink-soft); font-size: 14px;
+  margin-bottom: 14px; line-height: 1.5;
+}
+.tags { margin: 10px 0 16px; }
+.tag {
+  display: inline-block;
+  background: var(--bg-soft);
+  color: var(--ink);
+  padding: 4px 12px; border-radius: 999px;
+  font-size: 13px; margin: 3px 5px 3px 0;
+  border: 1px solid var(--line);
+}
+.ex {
+  background: var(--bg-soft);
+  border-radius: 12px;
+  padding: 12px 16px; margin: 8px 0;
+}
+.ex .diff {
+  color: var(--accent-soft);
+  font-size: 11px; letter-spacing: .12em;
+  text-transform: uppercase; font-weight: 500;
+  margin-bottom: 4px;
+}
+.ex .ex-title { font-weight: 500; margin-bottom: 2px; }
+.ex .ex-desc { color: var(--ink-soft); font-size: 14px; }

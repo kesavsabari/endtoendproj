@@ -1,0 +1,2000 @@
+{"text": "Introduction to Python Programming for Beginners", "label": "programming"}
+{"text": "Java Programming Fundamentals: Variables and Data Types", "label": "programming"}
+{"text": "Object-Oriented Programming with C++ Classes and Objects", "label": "programming"}
+{"text": "Data Structures in JavaScript: Arrays and Linked Lists", "label": "programming"}
+{"text": "Web Development with HTML5, CSS3, and JavaScript", "label": "programming"}
+{"text": "Database Management Systems with MySQL and SQL", "label": "programming"}
+{"text": "Cloud Computing with AWS and Azure Architecture", "label": "programming"}
+{"text": "Machine Learning with scikit-learn and TensorFlow Libraries", "label": "programming"}
+{"text": "Data Visualization with Matplotlib and Seaborn Libraries", "label": "programming"}
+{"text": "Web Scraping with BeautifulSoup and Requests Libraries", "label": "programming"}
+{"text": "Network Fundamentals: Protocols and Network Security", "label": "programming"}
+{"text": "Cyber Security with Hack The Box and Kali Linux", "label": "programming"}
+{"text": "DevOps with Docker and Kubernetes Deployment", "label": "programming"}
+{"text": "API Design with RESTful and GraphQL Architectures", "label": "programming"}
+{"text": "Game Development with Python and Pygame Library", "label": "programming"}
+{"text": "Artificial Intelligence with TensorFlow and Keras APIs", "label": "programming"}
+{"text": "Linux Shell Scripting and Command Line Interface", "label": "programming"}
+{"text": "Regular Expressions: Pattern Matching and Text Analysis", "label": "programming"}
+{"text": "Cryptography with AES and RSA Encryption Algorithms", "label": "programming"}
+{"text": "Computer Vision with OpenCV and Image Processing", "label": "programming"}
+{"text": "Geographic Information Systems with ArcGIS and QGIS", "label": "programming"}
+{"text": "Algorithmic Thinking with Dynamic Programming and Greedy", "label": "programming"}
+{"text": "Blockchain Development with Ethereum and Solidity", "label": "programming"}
+{"text": "Full-Stack Development with Ruby on Rails Framework", "label": "programming"}
+{"text": "Mobile App Development with React Native and Flutter", "label": "programming"}
+{"text": "Testing and Debugging with JUnit and Mockito Frameworks", "label": "programming"}
+{"text": "Version Control with Git and GitHub Best Practices", "label": "programming"}
+{"text": "Parallel Processing with MPI and OpenMP Libraries", "label": "programming"}
+{"text": "Web Services with SOAP and WSDL XML Standards", "label": "programming"}
+{"text": "Business Intelligence with Power BI and Tableau Software", "label": "programming"}
+{"text": "Data Warehousing with Amazon Redshift and Exasol", "label": "programming"}
+{"text": "Statistical Analysis with R and pandas Libraries", "label": "programming"}
+{"text": "Machine Learning Model Deployment with TensorFlow Serving", "label": "programming"}
+{"text": "Cloud Security with AWS IAM and Azure Active Directory", "label": "programming"}
+{"text": "Microservices Architecture with Docker and Kubernetes", "label": "programming"}
+{"text": "Cybersecurity Threats and Incident Response Planning", "label": "programming"}
+{"text": "Introduction to Programming Fundamentals and Concepts", "label": "programming"}
+{"text": "Understanding Loops and Conditional Statements in Programming", "label": "programming"}
+{"text": "Arrays and Vectors in Programming Basics", "label": "programming"}
+{"text": "Data Structures for Efficient Data Management", "label": "programming"}
+{"text": "Object-Oriented Programming Principles and Practices", "label": "programming"}
+{"text": "Understanding Algorithms and Their Applications", "label": "programming"}
+{"text": "Mastering Python for Data Analysis and Science", "label": "programming"}
+{"text": "Building Robust Web Applications with HTML and CSS", "label": "programming"}
+{"text": "Understanding SQL for Database Management Systems", "label": "programming"}
+{"text": "Introduction to Cybersecurity and Data Protection", "label": "programming"}
+{"text": "Artificial Intelligence and Machine Learning Basics", "label": "programming"}
+{"text": "Building Mobile Apps with Java and Android", "label": "programming"}
+{"text": "Understanding Networking Fundamentals for Web Development", "label": "programming"}
+{"text": "Learning Git and Version Control for Code Management", "label": "programming"}
+{"text": "API Design and Development for Web Services", "label": "programming"}
+{"text": "Game Development with C++ and Unity", "label": "programming"}
+{"text": "Building a Personal Portfolio Website with HTML and CSS", "label": "programming"}
+{"text": "JavaScript Basics for Front-End Web Development", "label": "programming"}
+{"text": "Learning React for Scalable Front-End UI Development", "label": "programming"}
+{"text": "Understanding Blockchain and Cryptocurrency Fundamentals", "label": "programming"}
+{"text": "Designing and Developing a Chatbot with AI", "label": "programming"}
+{"text": "Introduction to Cloud Computing and Services", "label": "programming"}
+{"text": "Web Scraping Basics with Python and Beautiful Soup", "label": "programming"}
+{"text": "Mastering Node.js for Real-Time Web Development", "label": "programming"}
+{"text": "Building a Web Application with Ruby on Rails", "label": "programming"}
+{"text": "Introduction to Machine Learning with TensorFlow", "label": "programming"}
+{"text": "Understanding Computer Vision and Image Processing", "label": "programming"}
+{"text": "Learning Docker for Containerization and Deployment", "label": "programming"}
+{"text": "Designing and Implementing a RESTful API", "label": "programming"}
+{"text": "Creating a Responsive Web Application with Bootstrap", "label": "programming"}
+{"text": "Building a Desktop Application with Electron", "label": "programming"}
+{"text": "Introduction to DevOps and Continuous Integration", "label": "programming"}
+{"text": "Learning TypeScript for Advanced JavaScript Development", "label": "programming"}
+{"text": "Understanding WebAssembly for Cross-Platform Development", "label": "programming"}
+{"text": "Building a Game Server with Node.js and Socket.io", "label": "programming"}
+{"text": "Mastering GraphQL for Data Querying and API Design", "label": "programming"}
+{"text": "Learning Go for Scalable and Concurrent Programming", "label": "programming"}
+{"text": "Introduction to Python Programming Language", "label": "programming"}
+{"text": "C++ Programming for Beginners", "label": "programming"}
+{"text": "HTML5 and CSS3 Web Development", "label": "programming"}
+{"text": "JavaScript Frameworks and Libraries", "label": "programming"}
+{"text": "Data Structures and Algorithms in Python", "label": "programming"}
+{"text": "Object-Oriented Programming in Java", "label": "programming"}
+{"text": "Machine Learning with TensorFlow and Keras", "label": "programming"}
+{"text": "Database Management Systems and SQL", "label": "programming"}
+{"text": "Web Scraping with BeautifulSoup and Scrapy", "label": "programming"}
+{"text": "Cloud Computing with AWS and Azure", "label": "programming"}
+{"text": "Internet of Things Programming with Python", "label": "programming"}
+{"text": "Game Development with Unity and C#", "label": "programming"}
+{"text": "Artificial Intelligence and Deep Learning", "label": "programming"}
+{"text": "Cyber Security and Ethical Hacking", "label": "programming"}
+{"text": "DevOps and Continuous Integration", "label": "programming"}
+{"text": "Web Development with React and Node.js", "label": "programming"}
+{"text": "API Design and Development with REST", "label": "programming"}
+{"text": "Data Analysis with Pandas and NumPy", "label": "programming"}
+{"text": "Natural Language Processing and Text Mining", "label": "programming"}
+{"text": "WebAssembly and Client-Side Development", "label": "programming"}
+{"text": "Real-Time Web Development with WebSockets", "label": "programming"}
+{"text": "Secure Coding Practices and Threat Modeling", "label": "programming"}
+{"text": "Microservices Architecture and Service Discovery", "label": "programming"}
+{"text": "Kubernetes and Containerization with Docker", "label": "programming"}
+{"text": "TypeScript and Advanced JavaScript Concepts", "label": "programming"}
+{"text": "Blockchain Development with Smart Contracts", "label": "programming"}
+{"text": "Computer Vision with OpenCV and Python", "label": "programming"}
+{"text": "Geographic Information Systems and Mapping", "label": "programming"}
+{"text": "Data Visualization with D3.js and Matplotlib", "label": "programming"}
+{"text": "Full Stack Web Development with Django", "label": "programming"}
+{"text": "Testing and Quality Assurance with Jest", "label": "programming"}
+{"text": "Responsive and Mobile-First Web Design", "label": "programming"}
+{"text": "Serverless Computing with AWS Lambda and Azure Functions", "label": "programming"}
+{"text": "Network Programming with Sockets and TCP/IP", "label": "programming"}
+{"text": "Digital Signal Processing and Audio Programming", "label": "programming"}
+{"text": "Cryptography and Hashing Algorithms", "label": "programming"}
+{"text": "Introduction to Python Programming Fundamentals", "label": "programming"}
+{"text": "Java Programming for Beginners", "label": "programming"}
+{"text": "Data Structures in C++", "label": "programming"}
+{"text": "Introduction to JavaScript Programming", "label": "programming"}
+{"text": "SQL Database Management", "label": "programming"}
+{"text": "Introduction to Data Science", "label": "programming"}
+{"text": "Object-Oriented Programming Concepts", "label": "programming"}
+{"text": "Python Machine Learning Techniques", "label": "programming"}
+{"text": "Web Development with HTML/CSS", "label": "programming"}
+{"text": "Introduction to Algorithm Design", "label": "programming"}
+{"text": "C Programming Language Basics", "label": "programming"}
+{"text": "Data Visualization Techniques", "label": "programming"}
+{"text": "Web Development with React", "label": "programming"}
+{"text": "Introduction to Computer Networks", "label": "programming"}
+{"text": "Introduction to Cyber Security", "label": "programming"}
+{"text": "Python Data Analysis with Pandas", "label": "programming"}
+{"text": "Introduction to Database Systems", "label": "programming"}
+{"text": "Introduction to Cloud Computing", "label": "programming"}
+{"text": "Java Web Development", "label": "programming"}
+{"text": "Introduction to Artificial Intelligence", "label": "programming"}
+{"text": "R Programming Language Basics", "label": "programming"}
+{"text": "Mobile App Development with Java", "label": "programming"}
+{"text": "Introduction to DevOps", "label": "programming"}
+{"text": "Python Web Development with Flask", "label": "programming"}
+{"text": "Introduction to Statistical Analysis", "label": "programming"}
+{"text": "Introduction to Computer Vision", "label": "programming"}
+{"text": "Introduction to Networking Protocols", "label": "programming"}
+{"text": "Web Development with Angular", "label": "programming"}
+{"text": "Introduction to Data Mining", "label": "programming"}
+{"text": "Introduction to Operating Systems", "label": "programming"}
+{"text": "Rust Programming Language Basics", "label": "programming"}
+{"text": "Introduction to Natural Language Processing", "label": "programming"}
+{"text": "Introduction to Game Development", "label": "programming"}
+{"text": "Python Unit Testing with Unittest", "label": "programming"}
+{"text": "Introduction to Information Security", "label": "programming"}
+{"text": "Introduction to Python Programming Basics", "label": "programming"}
+{"text": "Web Development with HTML and CSS", "label": "programming"}
+{"text": "JavaScript Fundamentals for Frontend Development", "label": "programming"}
+{"text": "Database Management with MySQL and SQL", "label": "programming"}
+{"text": "C++ Programming Language and Data Structures", "label": "programming"}
+{"text": "Object-Oriented Programming Concepts in Python", "label": "programming"}
+{"text": "Machine Learning with Scikit-learn and TensorFlow", "label": "programming"}
+{"text": "Cybersecurity Threats and Vulnerability Management", "label": "programming"}
+{"text": "API Design and RESTful Web Services", "label": "programming"}
+{"text": "Cloud Computing with Amazon Web Services", "label": "programming"}
+{"text": "DevOps and Continuous Integration Practices", "label": "programming"}
+{"text": "Test-Driven Development and Automation", "label": "programming"}
+{"text": "Version Control with Git and SVN", "label": "programming"}
+{"text": "Advanced Java Programming Techniques and Frameworks", "label": "programming"}
+{"text": "Web Scraping with Beautiful Soup and Requests", "label": "programming"}
+{"text": "Natural Language Processing with NLTK and SpaCy", "label": "programming"}
+{"text": "Mobile App Development with React Native", "label": "programming"}
+{"text": "UI/UX Design Principles and Best Practices", "label": "programming"}
+{"text": "Network Security and penetration Testing", "label": "programming"}
+{"text": "Embedded Systems and Microcontrollers with C", "label": "programming"}
+{"text": "Linux Operating System Administration and Security", "label": "programming"}
+{"text": "Blockchain Technology and Smart Contracts", "label": "programming"}
+{"text": "Cybersecurity and Information Assurance", "label": "programming"}
+{"text": "Full Stack Web Development with Node.js", "label": "programming"}
+{"text": "Computer Vision and Image Processing", "label": "programming"}
+{"text": "Scripting Languages like Ruby and Perl", "label": "programming"}
+{"text": "Assembly Language Programming and Low-Level Memory Management", "label": "programming"}
+{"text": "Data Science with Big Data Analytics", "label": "programming"}
+{"text": "Network Protocols and Communication Standards", "label": "programming"}
+{"text": "Advanced Machine Learning with Deep Learning Techniques", "label": "programming"}
+{"text": "Operating System Design and Implementation", "label": "programming"}
+{"text": "Introduction to Variables in Programming", "label": "programming"}
+{"text": "Control Structures: Conditional Statements", "label": "programming"}
+{"text": "Functions: Reusable Blocks of Code", "label": "programming"}
+{"text": "Object-Oriented Programming with Classes", "label": "programming"}
+{"text": "Arrays and Data Structures in Programming", "label": "programming"}
+{"text": "Algorithms: Solving Problems Efficiently", "label": "programming"}
+{"text": "Regular Expressions for Text Manipulation", "label": "programming"}
+{"text": "Error Handling and Exceptional Cases", "label": "programming"}
+{"text": "File Input and Output Operations", "label": "programming"}
+{"text": "Working with APIs and Web Services", "label": "programming"}
+{"text": "Database Management Systems and Queries", "label": "programming"}
+{"text": "Frontend Development with HTML/CSS", "label": "programming"}
+{"text": "Intro to JavaScript and Node.js", "label": "programming"}
+{"text": "C++ Programming Fundamentals and Best Practices", "label": "programming"}
+{"text": "Machine Learning with Scikit-Learn", "label": "programming"}
+{"text": "Web Development with React and Redux", "label": "programming"}
+{"text": "Security in Web Development with HTTPS", "label": "programming"}
+{"text": "Introduction to Linux and Command Line", "label": "programming"}
+{"text": "Version Control with Git and GitHub", "label": "programming"}
+{"text": "Testing and Debugging Techniques", "label": "programming"}
+{"text": "TypeScript Fundamentals and Best Practices", "label": "programming"}
+{"text": "SQL Database Design and Optimization", "label": "programming"}
+{"text": "Full Stack Development with Ruby on Rails", "label": "programming"}
+{"text": "Mobile App Development with Java and Kotlin", "label": "programming"}
+{"text": "Internet of Things (IoT) with Python", "label": "programming"}
+{"text": "Cybersecurity Fundamentals and Threat Analysis", "label": "programming"}
+{"text": "Geospatial Analysis with Geopandas and Folium", "label": "programming"}
+{"text": "Blockchain Development with Solidity and Ethereum", "label": "programming"}
+{"text": "Quantitative Trading with Python and pandas", "label": "programming"}
+{"text": "Computer Vision with OpenCV and TensorFlow", "label": "programming"}
+{"text": "DevOps and Continuous Integration with Docker", "label": "programming"}
+{"text": "Python Data Structures and File Input/Output", "label": "programming"}
+{"text": "Java Object-Oriented Design Principles and Best Practices", "label": "programming"}
+{"text": "Data Visualization Using Matplotlib and Seaborn", "label": "programming"}
+{"text": "SQL Database Design and Query Optimization", "label": "programming"}
+{"text": "C++ Arrays and Pointers Management", "label": "programming"}
+{"text": "JavaScript Front-End Web Development Frameworks", "label": "programming"}
+{"text": "React Hooks for Stateful Functional Components", "label": "programming"}
+{"text": "Node.js Server-Side Development Fundamentals", "label": "programming"}
+{"text": ".NET Core Microservices Architecture", "label": "programming"}
+{"text": "TypeScript for Large-Scale JavaScript Projects", "label": "programming"}
+{"text": "Kubernetes Cluster Management for Cloud Deployments", "label": "programming"}
+{"text": "Spring Boot Framework for Enterprise Java", "label": "programming"}
+{"text": "Docker Containerization for DevOps", "label": "programming"}
+{"text": "Angular Router with Lazy Loading Feature", "label": "programming"}
+{"text": "Ruby on Rails Framework and MVC", "label": "programming"}
+{"text": "Swift Programming for iOS and macOS", "label": "programming"}
+{"text": "Git Branching Strategies for Collaboration", "label": "programming"}
+{"text": "Regular Expressions for Text Pattern Matching", "label": "programming"}
+{"text": "ASP.NET Core MVC and Razor Pages", "label": "programming"}
+{"text": "PHP Object-Oriented Programming and Frameworks", "label": "programming"}
+{"text": "Go Concurrency Model and Goroutines", "label": "programming"}
+{"text": "Rust Programming Language Fundamentals", "label": "programming"}
+{"text": "Web Security and Authentication Techniques", "label": "programming"}
+{"text": "Flutter UI Widgets for Cross-Platform Apps", "label": "programming"}
+{"text": "TensorFlow Model Training and Deployment", "label": "programming"}
+{"text": "React Native for Mobile App Development", "label": "programming"}
+{"text": "PostgreSQL Database Performance Optimization", "label": "programming"}
+{"text": "Visual Studio Code Extensions and Customization", "label": "programming"}
+{"text": "SQL Server Indexing and Query Tuning", "label": "programming"}
+{"text": "C# Generics and Delegates Explained", "label": "programming"}
+{"text": "Java 8 Lambda Expressions and Functional Interfaces", "label": "programming"}
+{"text": "Django Framework for Rapid Python Development", "label": "programming"}
+{"text": "ASP.NET Core SignalR Real-Time Web Apps", "label": "programming"}
+{"text": "Introduction to Python Programming", "label": "programming"}
+{"text": "Java Basics for Beginners Course", "label": "programming"}
+{"text": "Data Science with Python and Pandas", "label": "programming"}
+{"text": "JavaScript for Web Designers", "label": "programming"}
+{"text": "C++ Fundamentals for Game Development", "label": "programming"}
+{"text": "SQL Database Management Systems", "label": "programming"}
+{"text": "Ruby on Rails for Web Development", "label": "programming"}
+{"text": "iOS App Development with Swift", "label": "programming"}
+{"text": "Android App Development with Java", "label": "programming"}
+{"text": "Introduction to Git and Version Control", "label": "programming"}
+{"text": "Algorithm Design and Complexity Analysis", "label": "programming"}
+{"text": "Introduction to Basic Algebra Operations and Equations", "label": "mathematics"}
+{"text": "Understanding Fractions Decimals and Percents in Math", "label": "mathematics"}
+{"text": "Solving Quadratic Equations Using Factoring and Formula", "label": "mathematics"}
+{"text": "Linear Equations and Graphs on the Coordinate Plane", "label": "mathematics"}
+{"text": "Understanding Ratios Proportions and Similarity in Geometry", "label": "mathematics"}
+{"text": "Exploring Basic Concepts of Calculus Limits and Derivatives", "label": "mathematics"}
+{"text": "Understanding Statistics and Data Analysis in Math", "label": "mathematics"}
+{"text": "Solving Systems of Linear Equations in Two Variables", "label": "mathematics"}
+{"text": "Graphing Quadratic Functions and Analyzing Quadratic Equations", "label": "mathematics"}
+{"text": "Understanding Mathematical Induction and Proofs in Math", "label": "mathematics"}
+{"text": "Exploring Probability Concepts and Theoretical Probability", "label": "mathematics"}
+{"text": "Introduction to Trigonometry Angles and Identities", "label": "mathematics"}
+{"text": "Analyzing Conic Sections Circles Ellipses Parabolas and Hyperbolas", "label": "mathematics"}
+{"text": "Understanding Exponents and Logarithmic Functions in Math", "label": "mathematics"}
+{"text": "Introduction to Differential Equations and Basic Solutions", "label": "mathematics"}
+{"text": "Solving Linear and Quadratic Inequalities in One Variable", "label": "mathematics"}
+{"text": "Geometry of Circles Chords Arcs and Sectors", "label": "mathematics"}
+{"text": "Exploring Basic Concepts of Number Theory and Divisibility", "label": "mathematics"}
+{"text": "Graphing and Analyzing Functions on the Coordinate Plane", "label": "mathematics"}
+{"text": "Understanding Complex Numbers in Algebra and Calculus", "label": "mathematics"}
+{"text": "Introduction to Discrete Math and Its Applications", "label": "mathematics"}
+{"text": "Exploring Basic Concepts of Statistics Descriptive and Inferential", "label": "mathematics"}
+{"text": "Understanding Mathematical Modeling and Optimization Techniques", "label": "mathematics"}
+{"text": "Solving Systems of Linear Equations Using Matrices", "label": "mathematics"}
+{"text": "Introduction to Vector Calculus and Its Applications", "label": "mathematics"}
+{"text": "Analyzing and Solving Diophantine Equations and Congruences", "label": "mathematics"}
+{"text": "Understanding Geometry of Triangles and Polygons", "label": "mathematics"}
+{"text": "Exploring Basic Concepts of Financial Math and Interest Rates", "label": "mathematics"}
+{"text": "Introduction to Topology and Its Basic Concepts", "label": "mathematics"}
+{"text": "Understanding and Solving Optimization Problems and Linear Programming", "label": "mathematics"}
+{"text": "Solving and Analyzing Polynomial Equations and Inequalities", "label": "mathematics"}
+{"text": "Geometry of Prisms Cylinders Spheres and Cones", "label": "mathematics"}
+{"text": "Exploring Basic Concepts of Graph Theory and Its Applications", "label": "mathematics"}
+{"text": "Introduction to Computational Number Theory and Cryptography", "label": "mathematics"}
+{"text": "Calculus for Scientists and Engineers", "label": "mathematics"}
+{"text": "Introduction to Statistics and Data Analysis", "label": "mathematics"}
+{"text": "Algebraic Equations and Inequalities Solutions", "label": "mathematics"}
+{"text": "Geometry and Measurement Concepts", "label": "mathematics"}
+{"text": "Trigonometry Applications in Science and Engineering", "label": "mathematics"}
+{"text": "Differential Equations and Modeling", "label": "mathematics"}
+{"text": "Mathematical Proofs and Logical Reasoning", "label": "mathematics"}
+{"text": "Number Theory and Cryptography Fundamentals", "label": "mathematics"}
+{"text": "Probability and Stochastic Processes", "label": "mathematics"}
+{"text": "Linear Algebra and Matrix Operations", "label": "mathematics"}
+{"text": "Discrete Math and Graph Theory", "label": "mathematics"}
+{"text": "Topology and Shape in Mathematics", "label": "mathematics"}
+{"text": "Mathematical Finance and Economics", "label": "mathematics"}
+{"text": "Computer Science and Programming in Math", "label": "mathematics"}
+{"text": "Mathematical Logic and Set Theory", "label": "mathematics"}
+{"text": "Introduction to Combinatorics and Permutations", "label": "mathematics"}
+{"text": "Vector Calculus and Multivariable Analysis", "label": "mathematics"}
+{"text": "Mathematical Modeling in Real-World Scenarios", "label": "mathematics"}
+{"text": "Dynamical Systems and Chaos Theory", "label": "mathematics"}
+{"text": "Introduction to Abstract Algebra", "label": "mathematics"}
+{"text": "Mathematical Optimization Techniques", "label": "mathematics"}
+{"text": "Mathematics and Computer Vision", "label": "mathematics"}
+{"text": "Mathematics and Biology Intersections", "label": "mathematics"}
+{"text": "Game Theory and Strategic Decision Making", "label": "mathematics"}
+{"text": "Geometric Transformations and Symmetry", "label": "mathematics"}
+{"text": "Mathematical Concepts in Physics", "label": "mathematics"}
+{"text": "Time Series Analysis and Forecasting", "label": "mathematics"}
+{"text": "Mathematical Applications in Medicine and Health", "label": "mathematics"}
+{"text": "Introduction to Complex Analysis", "label": "mathematics"}
+{"text": "Computational Geometry and Algorithms", "label": "mathematics"}
+{"text": "Mathematical Modeling in Environmental Science", "label": "mathematics"}
+{"text": "Cryptography and Secure Data Exchange", "label": "mathematics"}
+{"text": "Mathematical Concepts in Economics", "label": "mathematics"}
+{"text": "Statistics and Machine Learning Applications", "label": "mathematics"}
+{"text": "Introduction to Measure Theory and Integration", "label": "mathematics"}
+{"text": "Mathematical Physics and Relativity", "label": "mathematics"}
+{"text": "Fractals and Self-Similarity in Math", "label": "mathematics"}
+{"text": "Mathematics and Computer Music", "label": "mathematics"}
+{"text": "Introduction to Functional Analysis", "label": "mathematics"}
+{"text": "Introduction to Basic Algebraic Expressions and Equations", "label": "mathematics"}
+{"text": "Solving Quadratic Equations with Real and Complex Roots", "label": "mathematics"}
+{"text": "Graphing Linear Equations and Inequalities in Slope-Intercept Form", "label": "mathematics"}
+{"text": "Understanding Basic Statistics and Data Analysis Concepts", "label": "mathematics"}
+{"text": "Exploring Functions and Relations in Mathematical Notation", "label": "mathematics"}
+{"text": "Solving Systems of Linear Equations Using Substitution and Elimination", "label": "mathematics"}
+{"text": "Introduction to Exponents and Exponential Functions", "label": "mathematics"}
+{"text": "Graphing Quadratic Functions and Equations in Vertex Form", "label": "mathematics"}
+{"text": "Understanding Basic Mathematical Logic and Proof Techniques", "label": "mathematics"}
+{"text": "Calculating Volumes and Surface Areas of 3D Shapes", "label": "mathematics"}
+{"text": "Introduction to Trigonometry and Circular Functions", "label": "mathematics"}
+{"text": "Solving Rational Equations and Expressions with Fractions", "label": "mathematics"}
+{"text": "Understanding Basic Probability and Statistics Concepts", "label": "mathematics"}
+{"text": "Graphing Polynomial Functions and Equations in Factored Form", "label": "mathematics"}
+{"text": "Calculating Derivatives and Limits in Calculus", "label": "mathematics"}
+{"text": "Exploring Geometric Shapes and Properties in Euclidean Space", "label": "mathematics"}
+{"text": "Introduction to Combinatorics and Counting Methods", "label": "mathematics"}
+{"text": "Solving Differential Equations and Modeling Real-World Systems", "label": "mathematics"}
+{"text": "Understanding Basic Geometry and Measurement Concepts", "label": "mathematics"}
+{"text": "Graphing Exponential Functions and Equations in Logarithmic Form", "label": "mathematics"}
+{"text": "Introduction to Discrete Mathematics and Mathematical Reasoning", "label": "mathematics"}
+{"text": "Solving Linear Programming Problems and Optimization", "label": "mathematics"}
+{"text": "Calculating Trapezoidal and Simpson's Rule Approximations", "label": "mathematics"}
+{"text": "Understanding Basic Number Theory and Prime Factors", "label": "mathematics"}
+{"text": "Introduction to Abstract Algebra and Group Theory", "label": "mathematics"}
+{"text": "Solving Vector Equations and Calculating Cross Products", "label": "mathematics"}
+{"text": "Exploring Fractals and Geometric Patterns in Math", "label": "mathematics"}
+{"text": "Understanding Basic Trigonometric Identities and Formulas", "label": "mathematics"}
+{"text": "Solving Optimization Problems Using Calculus and Linear Algebra", "label": "mathematics"}
+{"text": "Understanding Basic Set Theory and Operations", "label": "mathematics"}
+{"text": "Calculating Arc Lengths and Curves in Parametric Form", "label": "mathematics"}
+{"text": "Introduction to Differential Equations and Dynamical Systems", "label": "mathematics"}
+{"text": "Graphing Parametric Functions and Equations in Polar Form", "label": "mathematics"}
+{"text": "Understanding Basic Mathematical Modeling and Applications", "label": "mathematics"}
+{"text": "Solving Recurrence Relations and Counting Recursive Processes", "label": "mathematics"}
+{"text": "Introduction to Algebra", "label": "mathematics"}
+{"text": "Basic Geometry Principles and Theorems", "label": "mathematics"}
+{"text": "Understanding Trigonometry and its Applications", "label": "mathematics"}
+{"text": "Advanced Calculus Techniques and Concepts", "label": "mathematics"}
+{"text": "Introduction to Number Theory", "label": "mathematics"}
+{"text": "Understanding Graphs and Data Visualization", "label": "mathematics"}
+{"text": "Probability Theory and Statistical Analysis", "label": "mathematics"}
+{"text": "Calculus for Physicists and Engineers", "label": "mathematics"}
+{"text": "Abstract Algebra for Mathematicians", "label": "mathematics"}
+{"text": "Discrete Math for Computer Science", "label": "mathematics"}
+{"text": "Introduction to Differential Equations", "label": "mathematics"}
+{"text": "Statistics and Data Analysis", "label": "mathematics"}
+{"text": "Mathematics in Computer Science", "label": "mathematics"}
+{"text": "Group Theory and Symmetry", "label": "mathematics"}
+{"text": "Topology and its Real-World Applications", "label": "mathematics"}
+{"text": "Understanding Fractals and Self-Similarity", "label": "mathematics"}
+{"text": "Introduction to Non-Euclidean Geometry", "label": "mathematics"}
+{"text": "Mathematical Modeling and Simulation", "label": "mathematics"}
+{"text": "Geometry of Fractals and Chaos Theory", "label": "mathematics"}
+{"text": "Combinatorics and Counting Principles", "label": "mathematics"}
+{"text": "Mathematics of Cryptography and Coding", "label": "mathematics"}
+{"text": "Introduction to Measure Theory", "label": "mathematics"}
+{"text": "Understanding Vector Calculus and Multivariable Calculus", "label": "mathematics"}
+{"text": "Partial Differential Equations and Solutions", "label": "mathematics"}
+{"text": "Mathematical Induction and Recursion", "label": "mathematics"}
+{"text": "Introduction to Category Theory", "label": "mathematics"}
+{"text": "Real Analysis and Lebesgue Integration", "label": "mathematics"}
+{"text": "Understanding Chaos Theory and Dynamical Systems", "label": "mathematics"}
+{"text": "Mathematics for Economics and Finance", "label": "mathematics"}
+{"text": "Geometry and Tessellations", "label": "mathematics"}
+{"text": "Introduction to Mathematical Logic", "label": "mathematics"}
+{"text": "Mathematics of Computer Graphics", "label": "mathematics"}
+{"text": "Understanding and Solving Diophantine Equations", "label": "mathematics"}
+{"text": "Computability and Computational Complexity", "label": "mathematics"}
+{"text": "Introduction to Stochastic Processes", "label": "mathematics"}
+{"text": "Mathematical Applications in Biology", "label": "mathematics"}
+{"text": "Introduction to Computational Geometry", "label": "mathematics"}
+{"text": "Mathematics of Networks and Graph Theory", "label": "mathematics"}
+{"text": "Introduction to Analytic Geometry", "label": "mathematics"}
+{"text": "Introduction to Algebra: Solving Linear Equations", "label": "mathematics"}
+{"text": "Exploring Properties of Shapes: Angles and Degrees", "label": "mathematics"}
+{"text": "Understanding Percentages: Calculating Discounts and Markups", "label": "mathematics"}
+{"text": "Probability Theory: Random Events and Outcomes", "label": "mathematics"}
+{"text": "Analyzing Data with Statistics: Mean and Median", "label": "mathematics"}
+{"text": "Geometry Basics: Points, Lines, and Planes", "label": "mathematics"}
+{"text": "Graphing Functions: Sine and Cosine Waves", "label": "mathematics"}
+{"text": "Solving Quadratic Equations with Factoring", "label": "mathematics"}
+{"text": "Calculus for Beginners: Limits and Continuity", "label": "mathematics"}
+{"text": "Basic Trigonometry: Triangles and Angles", "label": "mathematics"}
+{"text": "Exploring Fractals: Geometry and Patterns", "label": "mathematics"}
+{"text": "Data Analysis with Graphs and Charts", "label": "mathematics"}
+{"text": "Introduction to Geometry: Points and Lines", "label": "mathematics"}
+{"text": "Understanding Ratios and Proportions", "label": "mathematics"}
+{"text": "Simplifying Fractions and Decimals", "label": "mathematics"}
+{"text": "Exploring Circle Properties: Radius and Diameter", "label": "mathematics"}
+{"text": "Probability with Coins and Dice", "label": "mathematics"}
+{"text": "Introduction to Calculus: Derivatives and Integrals", "label": "mathematics"}
+{"text": "Solving Word Problems with Math Formulas", "label": "mathematics"}
+{"text": "Mathematical Logic: Statements and Proofs", "label": "mathematics"}
+{"text": "Exploring Vectors: Magnitude and Direction", "label": "mathematics"}
+{"text": "Introduction to Number Theory: Prime Numbers", "label": "mathematics"}
+{"text": "Data Collection and Survey Design", "label": "mathematics"}
+{"text": "Understanding Exponents and Powers", "label": "mathematics"}
+{"text": "Introduction to Statistics: Data Analysis", "label": "mathematics"}
+{"text": "Solving Linear Systems with Matrices", "label": "mathematics"}
+{"text": "Mathematical Modeling: Real-World Applications", "label": "mathematics"}
+{"text": "Geometry with Triangles: Angles and Sides", "label": "mathematics"}
+{"text": "Understanding Conic Sections: Circles and Ellipses", "label": "mathematics"}
+{"text": "Probability with Real-World Examples", "label": "mathematics"}
+{"text": "Introduction to Fractals: Dimension and Scale", "label": "mathematics"}
+{"text": "Exploring Mathematical Induction", "label": "mathematics"}
+{"text": "Data Visualization with Charts and Graphs", "label": "mathematics"}
+{"text": "Introduction to Topology: Shapes and Spaces", "label": "mathematics"}
+{"text": "Elementary Algebra for Beginners", "label": "mathematics"}
+{"text": "Calculus for Physics and Engineering", "label": "mathematics"}
+{"text": "Discrete Math for Computer Science Majors", "label": "mathematics"}
+{"text": "Linear Algebra with Applications", "label": "mathematics"}
+{"text": "Geometry and Trigonometry Review", "label": "mathematics"}
+{"text": "Number Theory Fundamentals", "label": "mathematics"}
+{"text": "Probability and Statistics", "label": "mathematics"}
+{"text": "Graph Theory and Network Analysis", "label": "mathematics"}
+{"text": "Mathematical Modeling in Science", "label": "mathematics"}
+{"text": "Combinatorics and Permutation Problems", "label": "mathematics"}
+{"text": "Abstract Algebra Concepts", "label": "mathematics"}
+{"text": "Mathematical Logic Fundamentals", "label": "mathematics"}
+{"text": "Topology and Geometric Topology", "label": "mathematics"}
+{"text": "Vector Calculus for Engineers", "label": "mathematics"}
+{"text": "Partial Differential Equations", "label": "mathematics"}
+{"text": "Mathematical Methods in Finance", "label": "mathematics"}
+{"text": "Cryptography and Math", "label": "mathematics"}
+{"text": "Mathematical Biology and Ecology", "label": "mathematics"}
+{"text": "Real Analysis Review", "label": "mathematics"}
+{"text": "Complex Analysis Fundamentals", "label": "mathematics"}
+{"text": "Stochastic Processes and Modeling", "label": "mathematics"}
+{"text": "Functional Analysis Fundamentals", "label": "mathematics"}
+{"text": "Group Theory and Representation Theory", "label": "mathematics"}
+{"text": "Ring Theory and Module Theory", "label": "mathematics"}
+{"text": "Category Theory Fundamentals", "label": "mathematics"}
+{"text": "Non-Euclidean Geometry", "label": "mathematics"}
+{"text": "Fractals and Self-Similarity", "label": "mathematics"}
+{"text": "Tensors and Tensor Analysis", "label": "mathematics"}
+{"text": "Numerical Analysis Fundamentals", "label": "mathematics"}
+{"text": "Computational Mathematics and Simulations", "label": "mathematics"}
+{"text": "Introduction to Algebra and Basic Equations", "label": "mathematics"}
+{"text": "Properties of Congruent and Similar Figures", "label": "mathematics"}
+{"text": "Graphing Basic Functions on a Coordinate Plane", "label": "mathematics"}
+{"text": "Understanding and Solving Basic Quadratic Equations", "label": "mathematics"}
+{"text": "Learning and Applying the Pythagorean Theorem", "label": "mathematics"}
+{"text": "Exploring Properties of Basic Trigonometric Functions", "label": "mathematics"}
+{"text": "Understanding Exponents and Their Applications", "label": "mathematics"}
+{"text": "Analyzing and Comparing Fractions and Decimals", "label": "mathematics"}
+{"text": "Introduction to Basic Statistics and Data", "label": "mathematics"}
+{"text": "Understanding and Solving Basic Inequalities", "label": "mathematics"}
+{"text": "Introduction to Basic Trigonometry and Waves", "label": "mathematics"}
+{"text": "Exploring Basic Calculus and Limits", "label": "mathematics"}
+{"text": "Applications of Geometry in Real Life", "label": "mathematics"}
+{"text": "Understanding and Solving Basic Rational Equations", "label": "mathematics"}
+{"text": "Exploring Advanced Trigonometric Identities and Formulas", "label": "mathematics"}
+{"text": "Introduction to Basic Discrete Math and Graph Theory", "label": "mathematics"}
+{"text": "Learning and Applying Geometric Properties of Circles", "label": "mathematics"}
+{"text": "Understanding and Solving Basic Conic Sections", "label": "mathematics"}
+{"text": "Introduction to Basic Probability and Statistics", "label": "mathematics"}
+{"text": "Exploring Properties of Basic Functions and Relations", "label": "mathematics"}
+{"text": "Understanding and Solving Basic Exponential and Logarithmic Equations", "label": "mathematics"}
+{"text": "Introduction to Basic Analytic Geometry and Conic Sections", "label": "mathematics"}
+{"text": "Learning and Applying Basic Mathematical Modeling", "label": "mathematics"}
+{"text": "Understanding and Solving Basic Systems of Equations", "label": "mathematics"}
+{"text": "Introduction to Basic Topology and Point Set Theory", "label": "mathematics"}
+{"text": "Exploring Advanced Algebraic Structures and Groups", "label": "mathematics"}
+{"text": "Understanding and Solving Basic Differential Equations", "label": "mathematics"}
+{"text": "Introduction to Basic Number Theory and Algebraic Systems", "label": "mathematics"}
+{"text": "Learning and Applying Basic Mathematical Induction", "label": "mathematics"}
+{"text": "Understanding and Solving Basic Higher-Dimensional Geometry", "label": "mathematics"}
+{"text": "Introduction to Basic Mathematical Analysis and Metric Spaces", "label": "mathematics"}
+{"text": "Exploring Properties of Basic Fourier Analysis", "label": "mathematics"}
+{"text": "Understanding and Solving Basic Mathematical Optimization", "label": "mathematics"}
+{"text": "Introduction to Basic Information Theory and Coding", "label": "mathematics"}
+{"text": "Exploring Advanced Geometric Transformations and Projections", "label": "mathematics"}
+{"text": "Algebra Equations and Functions", "label": "mathematics"}
+{"text": "Trigonometry Angles and Triangles", "label": "mathematics"}
+{"text": "Calculus Limits and Derivatives", "label": "mathematics"}
+{"text": "Geometry Points Lines and Planes", "label": "mathematics"}
+{"text": "Introduction to the Solar System and Planetary Science", "label": "natural_sciences"}
+{"text": "Understanding the Human Body's Organ Systems and Functions", "label": "natural_sciences"}
+{"text": "Genetics and Heredity: The Science of Inheritance", "label": "natural_sciences"}
+{"text": "Introduction to Climate Change and Its Impact", "label": "natural_sciences"}
+{"text": "Principles of Ecology and Environmental Conservation", "label": "natural_sciences"}
+{"text": "Water Chemistry and the Importance of Aquatic Systems", "label": "natural_sciences"}
+{"text": "Introduction to Geology: The Earth's Structure and Processes", "label": "natural_sciences"}
+{"text": "Microbiology: The Study of Microorganisms and Diseases", "label": "natural_sciences"}
+{"text": "Physics of the Atmosphere and Weather Patterns", "label": "natural_sciences"}
+{"text": "Understanding Plant Biology and Photosynthesis", "label": "natural_sciences"}
+{"text": "Introduction to the Human Brain and Neuroscience", "label": "natural_sciences"}
+{"text": "Chemistry of Food and Nutrition: Science of Eating", "label": "natural_sciences"}
+{"text": "Understanding the Water Cycle and Earth's Hydrosphere", "label": "natural_sciences"}
+{"text": "Forensic Science: Application of Science to Crime Solving", "label": "natural_sciences"}
+{"text": "Animal Behavior and Ethology: The Study of Animals", "label": "natural_sciences"}
+{"text": "Introduction to Computer Science for Natural Sciences", "label": "natural_sciences"}
+{"text": "Introduction to Oceanography: The Study of the World's Oceans", "label": "natural_sciences"}
+{"text": "Introduction to Botany: The Study of Plants", "label": "natural_sciences"}
+{"text": "Understanding Earth's Climate Zones and Biomes", "label": "natural_sciences"}
+{"text": "Introduction to Materials Science: Properties and Applications", "label": "natural_sciences"}
+{"text": "Understanding the Science of Fossils and Paleontology", "label": "natural_sciences"}
+{"text": "Introduction to Biophysics: Physics in Biological Systems", "label": "natural_sciences"}
+{"text": "Principles of Food Science and Technology", "label": "natural_sciences"}
+{"text": "Introduction to Geomatics: The Earth's Measurement and Mapping", "label": "natural_sciences"}
+{"text": "Understanding the Science of Climate and Weather Modelling", "label": "natural_sciences"}
+{"text": "Introduction to Soil Science and Conservation", "label": "natural_sciences"}
+{"text": "Understanding Human Evolution and the Emergence of Species", "label": "natural_sciences"}
+{"text": "Introduction to Wildlife Conservation and Management", "label": "natural_sciences"}
+{"text": "Understanding the Science of Natural Disasters and Hazards", "label": "natural_sciences"}
+{"text": "Introduction to Environmental Science and Sustainability", "label": "natural_sciences"}
+{"text": "Introduction to Natural Resources Management and Policy", "label": "natural_sciences"}
+{"text": "Principles of Animal Nutrition and Feed Science", "label": "natural_sciences"}
+{"text": "Understanding the Human Body's Response to Stress", "label": "natural_sciences"}
+{"text": "Introduction to Natural Gas and Energy Science", "label": "natural_sciences"}
+{"text": "Understanding the Science of Air and Water Pollution", "label": "natural_sciences"}
+{"text": "Introduction to Biotechnology: The Science of Living Systems", "label": "natural_sciences"}
+{"text": "Introduction to Natural Hazards and Emergency Management", "label": "natural_sciences"}
+{"text": "Photosynthesis and Its Role in Ecosystems", "label": "natural_sciences"}
+{"text": "Cellular Respiration and Energy Conversion Processes", "label": "natural_sciences"}
+{"text": "Evolutionary Principles and Modern Species", "label": "natural_sciences"}
+{"text": "The Structure and Function of DNA Molecules", "label": "natural_sciences"}
+{"text": "Introduction to Microbiology and Lab Techniques", "label": "natural_sciences"}
+{"text": "Principles of Geology and Plate Tectonics", "label": "natural_sciences"}
+{"text": "Climate Change Causes and Environmental Impacts", "label": "natural_sciences"}
+{"text": "Basic Concepts in Ecology and Biodiversity", "label": "natural_sciences"}
+{"text": "The Water Cycle and Earth's Hydrological System", "label": "natural_sciences"}
+{"text": "Understanding Earthquakes and Seismic Activity", "label": "natural_sciences"}
+{"text": "Meteorology and Weather Forecasting Techniques", "label": "natural_sciences"}
+{"text": "Introduction to Astronomy and Stars Formation", "label": "natural_sciences"}
+{"text": "Understanding the Importance of Carbon Cycle", "label": "natural_sciences"}
+{"text": "Principles of Genetics and Heredity", "label": "natural_sciences"}
+{"text": "Basic Botany and Plant Biology", "label": "natural_sciences"}
+{"text": "Marine Biology and Aquatic Ecosystems", "label": "natural_sciences"}
+{"text": "The Science of Sleep and Human Health", "label": "natural_sciences"}
+{"text": "Nutrition Science and Dietetics Basics", "label": "natural_sciences"}
+{"text": "Understanding Human Physiology and Anatomy", "label": "natural_sciences"}
+{"text": "The Human Microbiome and Gut Health", "label": "natural_sciences"}
+{"text": "Forensic Science and DNA Evidence", "label": "natural_sciences"}
+{"text": "Wildlife Conservation and Management Principles", "label": "natural_sciences"}
+{"text": "Principles of Soil Science and Fertilizers", "label": "natural_sciences"}
+{"text": "Understanding Climate and Atmospheric Science", "label": "natural_sciences"}
+{"text": "Introduction to Nanotechnology and Materials", "label": "natural_sciences"}
+{"text": "Environmental Toxicology and Pollution Effects", "label": "natural_sciences"}
+{"text": "Principles of Earth's Oceans and Coastal Systems", "label": "natural_sciences"}
+{"text": "Introduction to Paleontology and Fossil Record", "label": "natural_sciences"}
+{"text": "Understanding Human Behavior and Psychology", "label": "natural_sciences"}
+{"text": "The Science of Time and Quantum Mechanics", "label": "natural_sciences"}
+{"text": "Principles of Food Science and Safety", "label": "natural_sciences"}
+{"text": "Introduction to Environmental Science and Policy", "label": "natural_sciences"}
+{"text": "Understanding Human Immunology and Diseases", "label": "natural_sciences"}
+{"text": "Basic Concepts in Paleoclimatology and Ice", "label": "natural_sciences"}
+{"text": "The Science of Acoustics and Audio Physics", "label": "natural_sciences"}
+{"text": "Introduction to Cell Biology and Cellular Structure", "label": "natural_sciences"}
+{"text": "Understanding Photosynthesis and Its Importance for Life", "label": "natural_sciences"}
+{"text": "The Structure and Function of the Human Eye", "label": "natural_sciences"}
+{"text": "Introduction to Organic Chemistry and Chemical Bonding", "label": "natural_sciences"}
+{"text": "The Basics of Genetics and Hereditary Traits", "label": "natural_sciences"}
+{"text": "An Introduction to Climate Change and Global Warming", "label": "natural_sciences"}
+{"text": "The Biology of the Human Body and Its Systems", "label": "natural_sciences"}
+{"text": "Understanding Ecosystems and the Food Chain", "label": "natural_sciences"}
+{"text": "The Principles of Geology and Plate Tectonics", "label": "natural_sciences"}
+{"text": "The Study of Stars and Stellar Evolution", "label": "natural_sciences"}
+{"text": "Understanding the Water Cycle and Hydrology", "label": "natural_sciences"}
+{"text": "Introduction to Microbiology and Disease Prevention", "label": "natural_sciences"}
+{"text": "The Importance of Biodiversity and Ecosystem Balance", "label": "natural_sciences"}
+{"text": "Understanding the Human Brain and Its Functions", "label": "natural_sciences"}
+{"text": "The Science of the Weather and Meteorology", "label": "natural_sciences"}
+{"text": "The Basics of Immunology and the Immune System", "label": "natural_sciences"}
+{"text": "Understanding Human Nutrition and Dietetics", "label": "natural_sciences"}
+{"text": "Introduction to Zoology and Animal Behavior", "label": "natural_sciences"}
+{"text": "The Science of Materials and Physical Properties", "label": "natural_sciences"}
+{"text": "Understanding the Human Nervous System and Neuropsychology", "label": "natural_sciences"}
+{"text": "Introduction to Biochemistry and Molecular Interactions", "label": "natural_sciences"}
+{"text": "The Biology of the Human Immune System and Diseases", "label": "natural_sciences"}
+{"text": "Understanding the Earth's Atmosphere and Air Pollution", "label": "natural_sciences"}
+{"text": "Introduction to Marine Biology and Oceanography", "label": "natural_sciences"}
+{"text": "The Science of Earthquakes and Seismology", "label": "natural_sciences"}
+{"text": "Understanding Human Psychology and Mental Health", "label": "natural_sciences"}
+{"text": "The Principles of Entomology and Insect Behavior", "label": "natural_sciences"}
+{"text": "The Biology of Plant Growth and Development", "label": "natural_sciences"}
+{"text": "Understanding the Human Circulatory System and Cardiology", "label": "natural_sciences"}
+{"text": "Introduction to Botany and Plant Ecology", "label": "natural_sciences"}
+{"text": "The Science of Soil and Pedology", "label": "natural_sciences"}
+{"text": "Understanding Human Reproductive Systems and Endocrinology", "label": "natural_sciences"}
+{"text": "Introduction to Anthropology and Human Evolution", "label": "natural_sciences"}
+{"text": "Introduction to Chemistry", "label": "natural_sciences"}
+{"text": "Plant Biology for Beginners", "label": "natural_sciences"}
+{"text": "Understanding Photosynthesis Process", "label": "natural_sciences"}
+{"text": "Evolutionary Biology Key Concepts", "label": "natural_sciences"}
+{"text": "Genetics Basics and Principles", "label": "natural_sciences"}
+{"text": "Cell Structure and Function", "label": "natural_sciences"}
+{"text": "Molecular Biology Overview", "label": "natural_sciences"}
+{"text": "Microbiology Fundamentals and Applications", "label": "natural_sciences"}
+{"text": "Ecosystems and Biodiversity Principles", "label": "natural_sciences"}
+{"text": "Geology Fundamentals and Rock Cycle", "label": "natural_sciences"}
+{"text": "Introduction to Oceanography", "label": "natural_sciences"}
+{"text": "Earth's Atmosphere Composition and Pressure", "label": "natural_sciences"}
+{"text": "Weather Patterns and Forecasting", "label": "natural_sciences"}
+{"text": "Climate Change Causes and Effects", "label": "natural_sciences"}
+{"text": "Astronomy Fundamentals and Celestial Bodies", "label": "natural_sciences"}
+{"text": "Galaxy Formation and Evolution", "label": "natural_sciences"}
+{"text": "Stellar Life Cycle and Energy", "label": "natural_sciences"}
+{"text": "Understanding Plate Tectonics and Earthquakes", "label": "natural_sciences"}
+{"text": "Weathering and Erosion Processes", "label": "natural_sciences"}
+{"text": "Soil Science and Fertilizers", "label": "natural_sciences"}
+{"text": "Ecology and Population Dynamics", "label": "natural_sciences"}
+{"text": "Botany and Plant Classification", "label": "natural_sciences"}
+{"text": "Zoology and Animal Behavior", "label": "natural_sciences"}
+{"text": "Environmental Science and Conservation", "label": "natural_sciences"}
+{"text": "Water Cycle and Hydrology", "label": "natural_sciences"}
+{"text": "Earth's Magnetic Field and Navigation", "label": "natural_sciences"}
+{"text": "Seismology and Earthquake Detection", "label": "natural_sciences"}
+{"text": "Geothermal Energy and Resources", "label": "natural_sciences"}
+{"text": "Ocean Currents and Saltwater Ecosystems", "label": "natural_sciences"}
+{"text": "Agriculture and Crop Management", "label": "natural_sciences"}
+{"text": "Forensic Science and DNA Analysis", "label": "natural_sciences"}
+{"text": "Biochemistry and Metabolic Processes", "label": "natural_sciences"}
+{"text": "Pharmacology and Medicinal Plants", "label": "natural_sciences"}
+{"text": "Biotechnology and Genetic Engineering", "label": "natural_sciences"}
+{"text": "Mathematics in Natural Sciences", "label": "natural_sciences"}
+{"text": "Quantum Mechanics and Particle Physics", "label": "natural_sciences"}
+{"text": "Introduction to Geophysics", "label": "natural_sciences"}
+{"text": "Paleoclimatology and Fossil Record", "label": "natural_sciences"}
+{"text": "Introduction to Botany and Plant Life Cycles", "label": "natural_sciences"}
+{"text": "Principles of Geology and Earth Systems", "label": "natural_sciences"}
+{"text": "Cellular Respiration and Energy in Living Cells", "label": "natural_sciences"}
+{"text": "Classification and Evolutionary History of Animals", "label": "natural_sciences"}
+{"text": "Photosynthesis and Carbon Sequestration Processes", "label": "natural_sciences"}
+{"text": "Introduction to Atmospheric Science and Weather Patterns", "label": "natural_sciences"}
+{"text": "Basic Principles of Oceanography and Marine Life", "label": "natural_sciences"}
+{"text": "Understanding Human Biology and Anatomical Systems", "label": "natural_sciences"}
+{"text": "Basic Physics for Science Students: Motion, Force", "label": "natural_sciences"}
+{"text": "Principles of Organic Chemistry and Molecules", "label": "natural_sciences"}
+{"text": "Soil Science and Fertilization Techniques for Plants", "label": "natural_sciences"}
+{"text": "Introduction to Entomology and Insect Diversity", "label": "natural_sciences"}
+{"text": "Basic Principles of Hydrology and Water Cycle", "label": "natural_sciences"}
+{"text": "Understanding Human Genetics and Traits Inheritance", "label": "natural_sciences"}
+{"text": "Principles of Crystallography and Solid-State Physics", "label": "natural_sciences"}
+{"text": "Basic Principles of Ecology and Ecosystems", "label": "natural_sciences"}
+{"text": "Introduction to Marine Biology and Conservation", "label": "natural_sciences"}
+{"text": "Understanding Plant Pathology and Disease Control", "label": "natural_sciences"}
+{"text": "Basic Principles of Materials Science and Engineering", "label": "natural_sciences"}
+{"text": "Introduction to Neuroscience and Brain Function", "label": "natural_sciences"}
+{"text": "Soil Microbiology and Fungi Interactions with Plants", "label": "natural_sciences"}
+{"text": "Principles of Biochemistry and Metabolic Pathways", "label": "natural_sciences"}
+{"text": "Understanding Climate Change and Global Warming", "label": "natural_sciences"}
+{"text": "Basic Principles of Forensic Science and Investigation", "label": "natural_sciences"}
+{"text": "Introduction to Limnology and Freshwater Ecosystems", "label": "natural_sciences"}
+{"text": "Principles of Food Science and Nutrition", "label": "natural_sciences"}
+{"text": "Introduction to Geomorphology and Landscape Evolution", "label": "natural_sciences"}
+{"text": "Understanding Animal Nutrition and Dietary Requirements", "label": "natural_sciences"}
+{"text": "Basic Principles of Remote Sensing and GIS", "label": "natural_sciences"}
+{"text": "Introduction to Biotechnology and Genetic Engineering", "label": "natural_sciences"}
+{"text": "Soil Conservation and Management Techniques for Farmers", "label": "natural_sciences"}
+{"text": "Understanding Plant Tissue Culture and Micropropagation", "label": "natural_sciences"}
+{"text": "Principles of Environmental Toxicology and Pollution", "label": "natural_sciences"}
+{"text": "Introduction to Limnology and Wetland Ecosystems", "label": "natural_sciences"}
+{"text": "Photosynthesis and Cellular Respiration Process", "label": "natural_sciences"}
+{"text": "Classification of Living Organisms Biology", "label": "natural_sciences"}
+{"text": "Introduction to Cell Membranes and Transport", "label": "natural_sciences"}
+{"text": "Chemistry of Carbon and Organic Molecules", "label": "natural_sciences"}
+{"text": "Understanding Mitosis and Meiosis Cycles", "label": "natural_sciences"}
+{"text": "Human Body Systems and Organ Functions", "label": "natural_sciences"}
+{"text": "Weather Patterns and Atmospheric Pressure", "label": "natural_sciences"}
+{"text": "Introduction to DNA Structure and Replication", "label": "natural_sciences"}
+{"text": "Geology of Earth's Surface Processes", "label": "natural_sciences"}
+{"text": "Ecosystems and Community Interactions in Nature", "label": "natural_sciences"}
+{"text": "Chemical Reactions and Stoichiometry Basics", "label": "natural_sciences"}
+{"text": "Plant Anatomy and Development Processes", "label": "natural_sciences"}
+{"text": "Basic Genetics and Inheritance Principles", "label": "natural_sciences"}
+{"text": "Understanding the Solar System and Planets", "label": "natural_sciences"}
+{"text": "Introduction to Soil Science and Fertility", "label": "natural_sciences"}
+{"text": "Animal Behavior and Conservation Biology", "label": "natural_sciences"}
+{"text": "The Water Cycle and Hydrologic Processes", "label": "natural_sciences"}
+{"text": "Basic Electrical Properties of Materials", "label": "natural_sciences"}
+{"text": "Understanding Geology of Fossil Fuels", "label": "natural_sciences"}
+{"text": "Introduction to Microbiology and Infections", "label": "natural_sciences"}
+{"text": "Chemical Bonding and Molecular Geometry", "label": "natural_sciences"}
+{"text": "Understanding Oceans and Marine Ecosystems", "label": "natural_sciences"}
+{"text": "Introduction to Botany and Plant Morphology", "label": "natural_sciences"}
+{"text": "Chemical Equilibrium and Reaction Kinetics", "label": "natural_sciences"}
+{"text": "The Structure and Function of the Eye", "label": "natural_sciences"}
+{"text": "Introduction to Geomatics and Surveying", "label": "natural_sciences"}
+{"text": "Basic Principles of Acoustics and Sound", "label": "natural_sciences"}
+{"text": "Understanding Nutrition Science and Dietetics", "label": "natural_sciences"}
+{"text": "The Human Nervous System and Brain Functions", "label": "natural_sciences"}
+{"text": "Understanding Crystallography and Materials Science", "label": "natural_sciences"}
+{"text": "Introduction to Soil Mechanics and Engineering", "label": "natural_sciences"}
+{"text": "Basic Principles of Quantum Mechanics", "label": "natural_sciences"}
+{"text": "Understanding the Human Skeletal System", "label": "natural_sciences"}
+{"text": "Biology of Cells: Structure and Function", "label": "natural_sciences"}
+{"text": "The Water Cycle: Formation and Processes", "label": "natural_sciences"}
+{"text": "Introduction to Quantum Mechanics and Principles", "label": "natural_sciences"}
+{"text": "Chemical Bonding: Types and Applications", "label": "natural_sciences"}
+{"text": "Photosynthesis: The Energy Source for Life", "label": "natural_sciences"}
+{"text": "Earth's Atmosphere: Composition and Pressure", "label": "natural_sciences"}
+{"text": "Genetics: DNA and Heredity Explained", "label": "natural_sciences"}
+{"text": "Introduction to Geology: Earth's Formation", "label": "natural_sciences"}
+{"text": "Climate Change: Causes and Effects", "label": "natural_sciences"}
+{"text": "Physics of Motion: Laws and Applications", "label": "natural_sciences"}
+{"text": "Plant Biology: Growth and Development Stages", "label": "natural_sciences"}
+{"text": "Environmental Science: Human Impact Studies", "label": "natural_sciences"}
+{"text": "Chemistry of Elements: Properties and Uses", "label": "natural_sciences"}
+{"text": "Ecology: Interacting Systems within Ecosystems", "label": "natural_sciences"}
+{"text": "Astronomy: Understanding the Solar System", "label": "natural_sciences"}
+{"text": "Geological Time: Scale and Eras Explanation", "label": "natural_sciences"}
+{"text": "Weather Patterns: Forecasting Methods", "label": "natural_sciences"}
+{"text": "Molecular Biology: Structure and Interactions", "label": "natural_sciences"}
+{"text": "Human Anatomy: Systems and Functions Overview", "label": "natural_sciences"}
+{"text": "Biomechanics: Engineering and Biological Systems", "label": "natural_sciences"}
+{"text": "Oceanography: Studying the Ocean's Role", "label": "natural_sciences"}
+{"text": "Introduction to Astrobiology: Life in Space", "label": "natural_sciences"}
+{"text": "Soil Science: Formation and Nutrient Cycles", "label": "natural_sciences"}
+{"text": "Mathematical Modeling in Science: Applications", "label": "natural_sciences"}
+{"text": "Evolutionary Biology: Species and Adaptation", "label": "natural_sciences"}
+{"text": "Earth's Climate Zones: Variations and Factors", "label": "natural_sciences"}
+{"text": "Crystal Chemistry: Structure and Properties", "label": "natural_sciences"}
+{"text": "Introduction to Biochemistry: Molecules and Processes", "label": "natural_sciences"}
+{"text": "Seismology: Studying Earthquakes and Waves", "label": "natural_sciences"}
+{"text": "Planetary Science: Formation and Characteristics", "label": "natural_sciences"}
+{"text": "Chemical Reactions: Rates and Equilibrium", "label": "natural_sciences"}
+{"text": "Geographic Information Systems (GIS) Applications", "label": "natural_sciences"}
+{"text": "Biodiversity: Understanding the Natural World", "label": "natural_sciences"}
+{"text": "Thermodynamics: Principles and Energy Transfer", "label": "natural_sciences"}
+{"text": "Materials Science: Properties and Applications", "label": "natural_sciences"}
+{"text": "Geospatial Analysis: Techniques and Tools", "label": "natural_sciences"}
+{"text": "Introduction to Astronomy and the Solar System", "label": "natural_sciences"}
+{"text": "Cell Structure and Function in Biology", "label": "natural_sciences"}
+{"text": "Photosynthesis and its Importance to Ecosystems", "label": "natural_sciences"}
+{"text": "Geology of Volcanoes and Their Eruptive Patterns", "label": "natural_sciences"}
+{"text": "Introduction to Mechanical Engineering and Its Applications", "label": "engineering"}
+{"text": "Principles of Materials Science and Engineering", "label": "engineering"}
+{"text": "Computer-Aided Design and Drafting Fundamentals", "label": "engineering"}
+{"text": "Electrical Circuit Analysis and Network Theory", "label": "engineering"}
+{"text": "Microcontrollers and Embedded Systems Programming", "label": "engineering"}
+{"text": "Data Structures and Algorithms in Computer Science", "label": "engineering"}
+{"text": "Computer Vision and Image Processing Fundamentals", "label": "engineering"}
+{"text": "Robotics and Mechatronics System Design", "label": "engineering"}
+{"text": "Thermodynamics and Heat Transfer Principles", "label": "engineering"}
+{"text": "Introduction to Structural Analysis and Design", "label": "engineering"}
+{"text": "Welding and Joining Processes for Engineering", "label": "engineering"}
+{"text": "Automotive Engineering and Vehicle Systems", "label": "engineering"}
+{"text": "Control Systems and Automation Techniques", "label": "engineering"}
+{"text": "Sustainable Energy Systems and Renewable Energy", "label": "engineering"}
+{"text": "Engineering Ethics and Professional Practice", "label": "engineering"}
+{"text": "Introduction to Aerospace Engineering and Aerodynamics", "label": "engineering"}
+{"text": "Biomechanical Engineering and Medical Device Design", "label": "engineering"}
+{"text": "Introduction to Mechatronics and Automation Systems", "label": "engineering"}
+{"text": "Engineering Acoustics and Noise Reduction Techniques", "label": "engineering"}
+{"text": "Introduction to Software Engineering Principles", "label": "engineering"}
+{"text": "Fluid Mechanics and Hydraulics Fundamentals", "label": "engineering"}
+{"text": "Reliability and Maintenance Engineering for Equipment", "label": "engineering"}
+{"text": "Telecommunication Networks and Wireless Systems", "label": "engineering"}
+{"text": "Introduction to Nuclear Engineering and Radiation", "label": "engineering"}
+{"text": "Geotechnical Engineering and Soil Mechanics", "label": "engineering"}
+{"text": "Introduction to Industrial Automation Systems", "label": "engineering"}
+{"text": "Materials Science and Engineering for Sustainability", "label": "engineering"}
+{"text": "Environmental Engineering and Pollution Control", "label": "engineering"}
+{"text": "Introduction to Systems and Control Engineering", "label": "engineering"}
+{"text": "Advanced Robotics and Autonomous Systems", "label": "engineering"}
+{"text": "Machine Learning and Artificial Intelligence in Engineering", "label": "engineering"}
+{"text": "Introduction to Civil Engineering and Infrastructure", "label": "engineering"}
+{"text": "Computational Fluid Dynamics and Heat Transfer", "label": "engineering"}
+{"text": "Structural Health Monitoring and Condition Assessment", "label": "engineering"}
+{"text": "Geographic Information Systems for Engineering", "label": "engineering"}
+{"text": "Introduction to Power Systems and Energy Management", "label": "engineering"}
+{"text": "Human-Computer Interaction and User Experience Design", "label": "engineering"}
+{"text": "Introduction to Computer Networking and Protocols", "label": "engineering"}
+{"text": "Engineering Management and Project Planning", "label": "engineering"}
+{"text": "Cybersecurity and Information Assurance in Engineering", "label": "engineering"}
+{"text": "Introduction to Engineering Fundamentals", "label": "engineering"}
+{"text": "Design Principles in Mechanical Engineering", "label": "engineering"}
+{"text": "Materials Science and Engineering Basics", "label": "engineering"}
+{"text": "Systems Approach in Engineering Design", "label": "engineering"}
+{"text": "Mathematics for Engineers: Calculus Applications", "label": "engineering"}
+{"text": "Engineering Ethics and Professional Responsibility", "label": "engineering"}
+{"text": "Project Management for Engineers", "label": "engineering"}
+{"text": "Engineering Data Analysis and Statistics", "label": "engineering"}
+{"text": "Computer-Aided Design and Modeling", "label": "engineering"}
+{"text": "Mechatronics and Robotics Principles", "label": "engineering"}
+{"text": "Thermodynamics for Engineers: Fundamentals", "label": "engineering"}
+{"text": "Fluid Dynamics and Heat Transfer", "label": "engineering"}
+{"text": "Structural Analysis and Finite Elements", "label": "engineering"}
+{"text": "Aerospace Engineering Fundamentals and Principles", "label": "engineering"}
+{"text": "Civil Engineering Materials and Testing", "label": "engineering"}
+{"text": "Electrical Circuit Analysis and Design", "label": "engineering"}
+{"text": "Digital Signal Processing for Engineers", "label": "engineering"}
+{"text": "Computer Networks and Telecommunications", "label": "engineering"}
+{"text": "Web Development for Engineers and Scientists", "label": "engineering"}
+{"text": "Database Management Systems and Design", "label": "engineering"}
+{"text": "Artificial Intelligence and Machine Learning", "label": "engineering"}
+{"text": "Robotics and Mechatronics Systems Integration", "label": "engineering"}
+{"text": "Sustainable Engineering and Environmental Design", "label": "engineering"}
+{"text": "Renewable Energy Systems and Technologies", "label": "engineering"}
+{"text": "Energy Efficiency and Conservation Practices", "label": "engineering"}
+{"text": "Geological Engineering and Surveying", "label": "engineering"}
+{"text": "Hydraulic and Pneumatic Systems Design", "label": "engineering"}
+{"text": "Water Resources and Hydrology Engineering", "label": "engineering"}
+{"text": "Transportation Engineering and Safety Design", "label": "engineering"}
+{"text": "Nanotechnology and Materials Science", "label": "engineering"}
+{"text": "Biomechanical Engineering and Biomaterials", "label": "engineering"}
+{"text": "Medical Imaging and Healthcare Engineering", "label": "engineering"}
+{"text": "Principles of Mechanical Systems and Vibrations Analysis", "label": "engineering"}
+{"text": "Introduction to Robotics and Automation Engineering", "label": "engineering"}
+{"text": "Designing Efficient Electrical Circuits and Networks", "label": "engineering"}
+{"text": "Computer-Aided Design (CAD) Techniques for Engineers", "label": "engineering"}
+{"text": "Materials Science and Engineering Fundamentals", "label": "engineering"}
+{"text": "Civil Engineering: Structural Analysis and Design", "label": "engineering"}
+{"text": "Water Resources Engineering and Management", "label": "engineering"}
+{"text": "Geotechnical Engineering: Soil Mechanics and Properties", "label": "engineering"}
+{"text": "Thermodynamics and Heat Transfer Processes", "label": "engineering"}
+{"text": "Mechatronics and Control Systems Engineering", "label": "engineering"}
+{"text": "Construction Management and Estimation Techniques", "label": "engineering"}
+{"text": "Renewable Energy Systems and Sustainability", "label": "engineering"}
+{"text": "Digital Signal Processing and Filtering Techniques", "label": "engineering"}
+{"text": "Aerodynamics and Aerospace Engineering Fundamentals", "label": "engineering"}
+{"text": "Transportation Engineering and Infrastructure Design", "label": "engineering"}
+{"text": "Mechanical Properties of Materials Testing", "label": "engineering"}
+{"text": "Building Information Modelling (BIM) and Architecture", "label": "engineering"}
+{"text": "Geographical Information Systems (GIS) for Engineers", "label": "engineering"}
+{"text": "Advanced Topics in Electrical and Electronics Engineering", "label": "engineering"}
+{"text": "Structural Health Monitoring and Maintenance", "label": "engineering"}
+{"text": "Materials Selection and Specification for Engineers", "label": "engineering"}
+{"text": "Hydrology and Water Resources Engineering", "label": "engineering"}
+{"text": "Computational Fluid Dynamics (CFD) Simulations", "label": "engineering"}
+{"text": "Sustainable Urban Planning and Development", "label": "engineering"}
+{"text": "Advanced Materials and Nanotechnology Applications", "label": "engineering"}
+{"text": "Acoustics and Noise Control Engineering", "label": "engineering"}
+{"text": "Energy Efficiency and Building Systems", "label": "engineering"}
+{"text": "Advanced CAD and Simulation Software Tools", "label": "engineering"}
+{"text": "Geophysics and Geotechnical Engineering Applications", "label": "engineering"}
+{"text": "Industrial Automation and Control Systems", "label": "engineering"}
+{"text": "Mechanical Engineering Fundamentals and Principles", "label": "engineering"}
+{"text": "Automotive Design and Development Techniques", "label": "engineering"}
+{"text": "Structural Analysis and Materials Science", "label": "engineering"}
+{"text": "Computer Aided Design (CAD) Software", "label": "engineering"}
+{"text": "Mechatronics and Robotics Systems Integration", "label": "engineering"}
+{"text": "Civil Engineering Materials and Construction Methods", "label": "engineering"}
+{"text": "Signal Processing and Control Systems", "label": "engineering"}
+{"text": "Finite Element Analysis and Simulation Methods", "label": "engineering"}
+{"text": "Aerospace Engineering Principles and Applications", "label": "engineering"}
+{"text": "Environmental Engineering Systems and Solutions", "label": "engineering"}
+{"text": "Sustainable Energy Systems and Technologies", "label": "engineering"}
+{"text": "Biomechanical Systems and Injury Prevention", "label": "engineering"}
+{"text": "Human Factors and Ergonomics in Design", "label": "engineering"}
+{"text": "Electromagnetism and Electromagnetic Waves", "label": "engineering"}
+{"text": "Optimization Techniques in Engineering Problems", "label": "engineering"}
+{"text": "Machine Learning and Artificial Intelligence", "label": "engineering"}
+{"text": "Computational Fluid Dynamics and Simulation", "label": "engineering"}
+{"text": "Biomedical Engineering and Medical Devices", "label": "engineering"}
+{"text": "Materials Science and Nanotechnology", "label": "engineering"}
+{"text": "Robotics and Mechatronics Systems Design", "label": "engineering"}
+{"text": "Structural Dynamics and Vibrations Analysis", "label": "engineering"}
+{"text": "Digital Signal Processing and Audio Analysis", "label": "engineering"}
+{"text": "Thermal and Fluid Systems Design", "label": "engineering"}
+{"text": "Control Systems Engineering and Applications", "label": "engineering"}
+{"text": "Power Systems and Electrical Engineering", "label": "engineering"}
+{"text": "Geospatial Engineering and Mapping Techniques", "label": "engineering"}
+{"text": "Systems Analysis and Design Methodologies", "label": "engineering"}
+{"text": "Introduction to Engineering Design Process and Principles", "label": "engineering"}
+{"text": "Mechanical Engineering Fundamentals and Kinematics", "label": "engineering"}
+{"text": "Civil Engineering Materials and Structural Analysis", "label": "engineering"}
+{"text": "Electrical Engineering Circuit Analysis and Simulation", "label": "engineering"}
+{"text": "Computer Engineering Microprocessors and Embedded Systems", "label": "engineering"}
+{"text": "Environmental Engineering Water and Air Pollution Control", "label": "engineering"}
+{"text": "Aerospace Engineering Aerodynamics and Propulsion Systems", "label": "engineering"}
+{"text": "Biomechanical Engineering Medical Devices and Implants", "label": "engineering"}
+{"text": "Nuclear Engineering Power Generation and Reactor Safety", "label": "engineering"}
+{"text": "Geotechnical Engineering Soil Mechanics and Foundation Design", "label": "engineering"}
+{"text": "Robotics and Mechatronics System Integration and Control", "label": "engineering"}
+{"text": "Thermodynamics and Heat Transfer Principles and Applications", "label": "engineering"}
+{"text": "Vibration and Noise Control in Mechanical Systems", "label": "engineering"}
+{"text": "Control Systems and Feedback Loop Analysis", "label": "engineering"}
+{"text": "Signal Processing and Digital Communications Systems", "label": "engineering"}
+{"text": "Materials Science and Engineering Properties and Applications", "label": "engineering"}
+{"text": "Manufacturing Processes and Production Planning", "label": "engineering"}
+{"text": "Automotive Engineering Braking Systems and Safety Features", "label": "engineering"}
+{"text": "Marine Engineering Ship Design and Propulsion Systems", "label": "engineering"}
+{"text": "Petroleum Engineering Drilling and Production Operations", "label": "engineering"}
+{"text": "Mining Engineering Extraction and Processing Methods", "label": "engineering"}
+{"text": "Forensic Engineering Failure Analysis and Investigation", "label": "engineering"}
+{"text": "Structural Health Monitoring and Maintenance Techniques", "label": "engineering"}
+{"text": "Wind Energy Systems Design and Operation", "label": "engineering"}
+{"text": "Solar Energy Systems Installation and Maintenance", "label": "engineering"}
+{"text": "Geological Engineering Exploration and Mining Methods", "label": "engineering"}
+{"text": "Water Resources Engineering Hydrology and Water Supply", "label": "engineering"}
+{"text": "Hydroelectric Power Generation and Civil Engineering", "label": "engineering"}
+{"text": "Sustainable Building Design and Energy Efficiency", "label": "engineering"}
+{"text": "Geographic Information Systems and Mapping Technology", "label": "engineering"}
+{"text": "Transportation Engineering Road Design and Traffic Safety", "label": "engineering"}
+{"text": "Construction Management and Project Delivery Methods", "label": "engineering"}
+{"text": "Engineering Economics and Risk Management Principles", "label": "engineering"}
+{"text": "Introduction to Computer-Aided Design and Manufacturing Principles", "label": "engineering"}
+{"text": "Engineering Materials Science and Their Applications", "label": "engineering"}
+{"text": "Electromagnetic Theory and Electromagnetic Waves Basics", "label": "engineering"}
+{"text": "Mechatronics System Design and Development Techniques", "label": "engineering"}
+{"text": "Fluid Dynamics and Its Engineering Applications", "label": "engineering"}
+{"text": "Robotics and Mechatronics System Integration", "label": "engineering"}
+{"text": "Principles of Power Electronics and Control", "label": "engineering"}
+{"text": "Introduction to Mechatronics and Automation", "label": "engineering"}
+{"text": "Automotive Engineering Design and Testing", "label": "engineering"}
+{"text": "Advanced Engineering Mathematics for Problem Solving", "label": "engineering"}
+{"text": "Geographic Information Systems in Engineering Applications", "label": "engineering"}
+{"text": "Civil Engineering Surveying Methods and Techniques", "label": "engineering"}
+{"text": "Principles of Electrical Circuits and Circuit Analysis", "label": "engineering"}
+{"text": "Mechanics of Solids and Engineering Materials", "label": "engineering"}
+{"text": "Introduction to Renewable Energy Systems and Technologies", "label": "engineering"}
+{"text": "Aerospace Engineering and Aircraft Design Principles", "label": "engineering"}
+{"text": "Principles of Chemical Engineering and Process Design", "label": "engineering"}
+{"text": "Software Engineering Methodologies and Best Practices", "label": "engineering"}
+{"text": "Structural Analysis and Design for Civil Engineers", "label": "engineering"}
+{"text": "Introduction to Data Science and Engineering Applications", "label": "engineering"}
+{"text": "Mechanical Vibrations and Modal Analysis Basics", "label": "engineering"}
+{"text": "Principles of Refrigeration and Air Conditioning Systems", "label": "engineering"}
+{"text": "Introduction to Computer Networking and Security", "label": "engineering"}
+{"text": "Aerospace Engineering Computer-Aided Design Techniques", "label": "engineering"}
+{"text": "Engineering Economics and Cost-Benefit Analysis", "label": "engineering"}
+{"text": "Structural Reliability and Risk Analysis Methods", "label": "engineering"}
+{"text": "Introduction to Internet of Things and IoT", "label": "engineering"}
+{"text": "Mechatronics System Design for Robotics Applications", "label": "engineering"}
+{"text": "Advanced Heat Transfer and Thermal Energy Systems", "label": "engineering"}
+{"text": "Introduction to Machine Learning and AI Applications", "label": "engineering"}
+{"text": "Principles of Water Resources Engineering and Management", "label": "engineering"}
+{"text": "Introduction to Geotechnical Engineering and Soil Mechanics", "label": "engineering"}
+{"text": "Mechanical Engineering Thermodynamics and Heat Transfer", "label": "engineering"}
+{"text": "Introduction to Computer Hardware and System Design Principles", "label": "engineering"}
+{"text": "Mechanical Engineering Materials Properties and Applications", "label": "engineering"}
+{"text": "Aerospace Engineering Aerodynamics and Flight Dynamics Fundamentals", "label": "engineering"}
+{"text": "Electrical Engineering Circuit Analysis and Design Methods", "label": "engineering"}
+{"text": "Civil Engineering Structural Analysis and Design Techniques", "label": "engineering"}
+{"text": "Software Engineering Project Management and Development Life Cycle", "label": "engineering"}
+{"text": "Biomedical Engineering Biomaterials and Tissue Engineering Principles", "label": "engineering"}
+{"text": "Mechatronics Systems Design and Control Methods", "label": "engineering"}
+{"text": "Environmental Engineering Water Treatment and Conservation Techniques", "label": "engineering"}
+{"text": "Industrial Engineering Operations Research and Optimization Methods", "label": "engineering"}
+{"text": "Robotics and Mechatronics System Design and Control", "label": "engineering"}
+{"text": "Computer-Aided Design and Manufacturing for Engineering Applications", "label": "engineering"}
+{"text": "Electrical Power Systems Analysis and Grid Management", "label": "engineering"}
+{"text": "Mechanical Vibrations and Dynamics Principles", "label": "engineering"}
+{"text": "Digital Signal Processing and Filtering Methods", "label": "engineering"}
+{"text": "Automotive Engineering Vehicle Design and Performance Improvement", "label": "engineering"}
+{"text": "Nuclear Engineering Radiation Safety and Protection Principles", "label": "engineering"}
+{"text": "Computer Vision and Image Processing for Engineering Applications", "label": "engineering"}
+{"text": "Geotechnical Engineering Soil Mechanics and Foundation Analysis", "label": "engineering"}
+{"text": "Thermodynamics Principles and Applications for Engineering", "label": "engineering"}
+{"text": "Artificial Intelligence and Machine Learning for Engineers", "label": "engineering"}
+{"text": "Control Systems and Feedback Loop Design Principles", "label": "engineering"}
+{"text": "Data Analytics and Visualization for Engineering Decisions", "label": "engineering"}
+{"text": "Structural Dynamics and Vibration Analysis for Engineers", "label": "engineering"}
+{"text": "Engineering Mathematics and Statistics for Problem Solving", "label": "engineering"}
+{"text": "Sustainable Energy Systems Design and Development Principles", "label": "engineering"}
+{"text": "Microcontrollers and Embedded Systems Programming for Engineers", "label": "engineering"}
+{"text": "Advanced Materials and Manufacturing Techniques for Engineers", "label": "engineering"}
+{"text": "Signal Processing and Communication Systems for Engineers", "label": "engineering"}
+{"text": "Robotics and Autonomous Systems Design and Control", "label": "engineering"}
+{"text": "Computer Networks and Cybersecurity for Engineers", "label": "engineering"}
+{"text": "Biomechanical Engineering and Injury Prevention for Engineers", "label": "engineering"}
+{"text": "Introduction to Engineering Principles and Methods", "label": "engineering"}
+{"text": "Mechanical Engineering Fundamentals and Applications", "label": "engineering"}
+{"text": "Civil Engineering Design and Construction Practices", "label": "engineering"}
+{"text": "Electrical Engineering Circuit Analysis and Design", "label": "engineering"}
+{"text": "Aerospace Engineering Systems and Materials Science", "label": "engineering"}
+{"text": "Biomedical Engineering Devices and Medical Imaging", "label": "engineering"}
+{"text": "Chemical Engineering Process Control and Safety", "label": "engineering"}
+{"text": "Computer Hardware Design and Computer Engineering", "label": "engineering"}
+{"text": "Software Development Life Cycle and Methodologies", "label": "engineering"}
+{"text": "Data Structures and Algorithms in Programming", "label": "engineering"}
+{"text": "Networking Fundamentals and Network Security Protocols", "label": "engineering"}
+{"text": "Database Design and Management Systems Course", "label": "engineering"}
+{"text": "Robotics Engineering Design and Control Systems", "label": "engineering"}
+{"text": "Thermodynamics and Heat Transfer Principles Course", "label": "engineering"}
+{"text": "Materials Science and Engineering Lab Techniques", "label": "engineering"}
+{"text": "Engineering Statistics and Probability Fundamentals", "label": "engineering"}
+{"text": "Structural Analysis and Design Methodologies Course", "label": "engineering"}
+{"text": "Fluid Mechanics and Hydraulic Principles Course", "label": "engineering"}
+{"text": "Materials Selection and Engineering Application Course", "label": "engineering"}
+{"text": "Mechatronics Engineering Fundamentals and Design", "label": "engineering"}
+{"text": "Engineering Economics and Cost Analysis Course", "label": "engineering"}
+{"text": "Environmental Engineering and Impact Assessment", "label": "engineering"}
+{"text": "Geotechnical Engineering Analysis and Design Course", "label": "engineering"}
+{"text": "Introduction to Programming with Python", "label": "languages"}
+{"text": "Basic Japanese Kanji and Hiragana Writing", "label": "languages"}
+{"text": "Learning English as a Second Language", "label": "languages"}
+{"text": "Understanding Grammar and Syntax Rules of Spanish", "label": "languages"}
+{"text": "Basic French Phrases and Vocabulary for Travelers", "label": "languages"}
+{"text": "Understanding Chinese Characters and Pronunciation", "label": "languages"}
+{"text": "Essential Arabic Vocabulary for Beginners", "label": "languages"}
+{"text": "Mastering English Idioms and Colloquialisms", "label": "languages"}
+{"text": "Learning German through Interactive Online Lessons", "label": "languages"}
+{"text": "Understanding the Basics of Chinese Dialects", "label": "languages"}
+{"text": "Mastering English Pronunciation and Accent", "label": "languages"}
+{"text": "Essential Italian Vocabulary for Foodies", "label": "languages"}
+{"text": "Understanding the Rules of French Grammar", "label": "languages"}
+{"text": "Basic Portuguese Phrases for Travelers", "label": "languages"}
+{"text": "Learning Japanese through Anime and Manga", "label": "languages"}
+{"text": "Understanding the Basics of Swahili Language", "label": "languages"}
+{"text": "Mastering English Reading Comprehension Skills", "label": "languages"}
+{"text": "Essential Korean Vocabulary for Beginners", "label": "languages"}
+{"text": "Understanding the Rules of Arabic Grammar", "label": "languages"}
+{"text": "Learning German through Real-World Conversations", "label": "languages"}
+{"text": "Understanding the Basics of Russian Language", "label": "languages"}
+{"text": "Essential Spanish Vocabulary for Business", "label": "languages"}
+{"text": "Mastering English Writing and Composition", "label": "languages"}
+{"text": "Basic Hindi Phrases and Vocabulary for Travelers", "label": "languages"}
+{"text": "Understanding the Rules of Chinese Grammar", "label": "languages"}
+{"text": "Learning French through Online Courses", "label": "languages"}
+{"text": "Understanding the Basics of Hebrew Language", "label": "languages"}
+{"text": "Essential Arabic Vocabulary for Business", "label": "languages"}
+{"text": "Mastering English Listening Comprehension Skills", "label": "languages"}
+{"text": "Basic Dutch Phrases and Vocabulary for Travelers", "label": "languages"}
+{"text": "Understanding the Rules of Japanese Grammar", "label": "languages"}
+{"text": "Learning Italian through Music and Art", "label": "languages"}
+{"text": "Understanding the Basics of Polish Language", "label": "languages"}
+{"text": "Essential Korean Vocabulary for Travelers", "label": "languages"}
+{"text": "Mastering English Conversation Skills", "label": "languages"}
+{"text": "Basic Swedish Phrases and Vocabulary for Travelers", "label": "languages"}
+{"text": "Understanding the Rules of Portuguese Grammar", "label": "languages"}
+{"text": "Learning German through Cultural Immersion", "label": "languages"}
+{"text": "Understanding the Basics of Turkish Language", "label": "languages"}
+{"text": "Basics of Java Programming for Beginners", "label": "languages"}
+{"text": "Learning Spanish for Travel and Culture", "label": "languages"}
+{"text": "Mastering JavaScript for Web Development", "label": "languages"}
+{"text": "French Language and Culture for Travelers", "label": "languages"}
+{"text": "Understanding Grammar Rules in English", "label": "languages"}
+{"text": "Introduction to Python Data Analysis", "label": "languages"}
+{"text": "English Vocabulary Building for Business", "label": "languages"}
+{"text": "Mastering Mandarin Chinese Characters", "label": "languages"}
+{"text": "Basic Korean Language and Alphabet", "label": "languages"}
+{"text": "French Literature and Poetry Study", "label": "languages"}
+{"text": "History of the English Language", "label": "languages"}
+{"text": "Japanese Language and Culture Immersion", "label": "languages"}
+{"text": "German Language and Basic Phrases", "label": "languages"}
+{"text": "Understanding Linguistic Theories in Language", "label": "languages"}
+{"text": "Introduction to Arabic Alphabet and Writing", "label": "languages"}
+{"text": "Introduction to HTML and CSS", "label": "languages"}
+{"text": "Basic Portuguese Language and Pronunciation", "label": "languages"}
+{"text": "Understanding Language Acquisition and Learning", "label": "languages"}
+{"text": "Russian Language and Cyrillic Alphabet", "label": "languages"}
+{"text": "Introduction to Machine Learning with Python", "label": "languages"}
+{"text": "German Literature and Famous Authors", "label": "languages"}
+{"text": "Spanish Grammar Rules and Exercises", "label": "languages"}
+{"text": "Understanding Language and Culture Diversity", "label": "languages"}
+{"text": "Introduction to SQL Database Query", "label": "languages"}
+{"text": "Basic Italian Language and Phrases", "label": "languages"}
+{"text": "French Business Communication and Etiquette", "label": "languages"}
+{"text": "Introduction to Network Security with Python", "label": "languages"}
+{"text": "English Language and Literature Analysis", "label": "languages"}
+{"text": "Arabic Literature and Famous Authors", "label": "languages"}
+{"text": "Mastering French Business Language and Culture", "label": "languages"}
+{"text": "Introduction to Computer Vision with Python", "label": "languages"}
+{"text": "Understanding Language Translation and Interpretation", "label": "languages"}
+{"text": "Japanese Business Communication and Etiquette", "label": "languages"}
+{"text": "Basic Chinese Language and Characters", "label": "languages"}
+{"text": "Introduction to Cybersecurity with Python", "label": "languages"}
+{"text": "Introduction to Data Science with Python", "label": "languages"}
+{"text": "English Language and Accent Reduction", "label": "languages"}
+{"text": "Introduction to Game Development with Python", "label": "languages"}
+{"text": "Introduction to Linguistics and Language Structures", "label": "languages"}
+{"text": "English Grammar for International Students", "label": "languages"}
+{"text": "Basic Japanese Kanji Writing System", "label": "languages"}
+{"text": "Language and Culture in Global Communication", "label": "languages"}
+{"text": "Spanish Verb Tenses and Conjugation", "label": "languages"}
+{"text": "French Pronunciation and Accent Reduction", "label": "languages"}
+{"text": "German Grammar for Intermediate Learners", "label": "languages"}
+{"text": "Chinese Characters and Stroke Order", "label": "languages"}
+{"text": "Introduction to Arabic Script and Alphabet", "label": "languages"}
+{"text": "Portuguese Vocabulary and Idiomatic Expressions", "label": "languages"}
+{"text": "Russian Alphabet and Pronunciation", "label": "languages"}
+{"text": "English Syntax and Sentence Structure", "label": "languages"}
+{"text": "Korean Honorifics and Politeness", "label": "languages"}
+{"text": "Basic Sanskrit for Beginners", "label": "languages"}
+{"text": "Italian Grammar and Sentence Focus", "label": "languages"}
+{"text": "Language Learning Strategies and Techniques", "label": "languages"}
+{"text": "Vietnamese Tones and Pronunciation", "label": "languages"}
+{"text": "Turkish Verb Conjugation and Grammar", "label": "languages"}
+{"text": "Language and Identity in Society", "label": "languages"}
+{"text": "Hebrew Alphabet and Reading", "label": "languages"}
+{"text": "Czech Grammar and Vocabulary Building", "label": "languages"}
+{"text": "Introduction to Ancient Greek Language", "label": "languages"}
+{"text": "Greek Verb Conjugation and Syntax", "label": "languages"}
+{"text": "Farsi Alphabet and Language Basics", "label": "languages"}
+{"text": "Basic Hindi and Urdu Language Course", "label": "languages"}
+{"text": "Polish Grammar and Idioms", "label": "languages"}
+{"text": "Dutch Sentence Structure and Vocabulary", "label": "languages"}
+{"text": "Language Acquisition and Development", "label": "languages"}
+{"text": "Malay and Indonesian Language Fundamentals", "label": "languages"}
+{"text": "Arabic Verb Conjugation and Grammar", "label": "languages"}
+{"text": "Basque Language and Culture Basics", "label": "languages"}
+{"text": "Estonian Grammar and Language Practice", "label": "languages"}
+{"text": "Breton Language and History", "label": "languages"}
+{"text": "Language Teaching and Learning Methods", "label": "languages"}
+{"text": "Essential Grammar Rules for English Language Learners", "label": "languages"}
+{"text": "Spanish Vocabulary Building for Common Phrases and Expressions", "label": "languages"}
+{"text": "Basic French Conversational Skills for Travelers", "label": "languages"}
+{"text": "An Overview of Language Acquisition Theories", "label": "languages"}
+{"text": "Understanding Idioms and Colloquialisms in Language", "label": "languages"}
+{"text": "A Comprehensive Guide to Arabic Alphabet and Script", "label": "languages"}
+{"text": "Practical Japanese Kanji Characters and Stroke Order", "label": "languages"}
+{"text": "Conversational Hindi for Business and Social Interactions", "label": "languages"}
+{"text": "The Fundamentals of Chinese Character Writing and Reading", "label": "languages"}
+{"text": "Grammar and Syntax of the German Language", "label": "languages"}
+{"text": "French and Spanish Comparative Linguistics Studies", "label": "languages"}
+{"text": "Basic Hebrew Alphabet and Pronunciation Guide", "label": "languages"}
+{"text": "Understanding the History of English Language Evolution", "label": "languages"}
+{"text": "English to Spanish Translation Techniques and Strategies", "label": "languages"}
+{"text": "Introduction to Computer Science with Java Programming", "label": "languages"}
+{"text": "Basic Arabic Numbers and Calendar Systems", "label": "languages"}
+{"text": "Language and Culture of Modern France", "label": "languages"}
+{"text": "Essential Japanese Vocabulary for Business and Travel", "label": "languages"}
+{"text": "Practical Turkish Grammar and Sentence Structure", "label": "languages"}
+{"text": "Introduction to Portuguese Language and Culture", "label": "languages"}
+{"text": "Understanding the Structure of the Chinese Language", "label": "languages"}
+{"text": "A Beginner's Guide to Arabic Poetry and Literature", "label": "languages"}
+{"text": "The Art of Effective Spanish Public Speaking", "label": "languages"}
+{"text": "Basic German Vocabulary for Everyday Conversations", "label": "languages"}
+{"text": "The Evolution of Language in Modern Society", "label": "languages"}
+{"text": "English Language and Literature of the Victorian Era", "label": "languages"}
+{"text": "Practical Italian Conversational Skills for Beginners", "label": "languages"}
+{"text": "Understanding the Role of Language in Society", "label": "languages"}
+{"text": "Basic Korean Alphabet and Pronunciation Guide", "label": "languages"}
+{"text": "A Comprehensive Guide to English Grammar for Non-Natives", "label": "languages"}
+{"text": "Understanding the Impact of Technology on Language", "label": "languages"}
+{"text": "Introduction to the History of Language and Linguistics", "label": "languages"}
+{"text": "English to French Translation Techniques and Strategies", "label": "languages"}
+{"text": "Language Learning Strategies for Effective Communication", "label": "languages"}
+{"text": "A Beginner's Guide to Russian Alphabet and Script", "label": "languages"}
+{"text": "The Fundamentals of English Phonetics and Pronunciation", "label": "languages"}
+{"text": "Basic Swedish Vocabulary for Everyday Conversations", "label": "languages"}
+{"text": "Understanding the Role of Language in International Business", "label": "languages"}
+{"text": "Basic Spanish Conversation and Grammar for Beginners", "label": "languages"}
+{"text": "French Vocabulary for Travel and Tourism", "label": "languages"}
+{"text": "Japanese Kanji Characters and Writing Systems", "label": "languages"}
+{"text": "Introduction to Mandarin Chinese Characters", "label": "languages"}
+{"text": "Korean Grammar and Verb Conjugation Rules", "label": "languages"}
+{"text": "Arabic Alphabet and Pronunciation Guide", "label": "languages"}
+{"text": "German Idioms and Colloquial Expressions", "label": "languages"}
+{"text": "Portuguese for Business and Professional Communication", "label": "languages"}
+{"text": "Russian Language and Culture Basics", "label": "languages"}
+{"text": "Swedish Grammar and Sentence Structure", "label": "languages"}
+{"text": "Italian Pronunciation and Accent Reduction", "label": "languages"}
+{"text": "Basic Turkish Vocabulary and Phrases", "label": "languages"}
+{"text": "Greek Language and History Overview", "label": "languages"}
+{"text": "Polish Grammar and Conversation Practice", "label": "languages"}
+{"text": "Danish Language and Cultural Insights", "label": "languages"}
+{"text": "Norwegian Grammar and Verb Conjugation", "label": "languages"}
+{"text": "Finnish Language and Cultural Studies", "label": "languages"}
+{"text": "Czech Grammar and Sentence Structure", "label": "languages"}
+{"text": "Hungarian Language and History Overview", "label": "languages"}
+{"text": "Slovak Grammar and Conversation Practice", "label": "languages"}
+{"text": "Romanian Language and Cultural Insights", "label": "languages"}
+{"text": "Croatian Language and History Basics", "label": "languages"}
+{"text": "Bulgarian Grammar and Vocabulary Building", "label": "languages"}
+{"text": "Slovenian Language and Cultural Studies", "label": "languages"}
+{"text": "Estonian Grammar and Sentence Structure", "label": "languages"}
+{"text": "Latvian Language and Cultural Overview", "label": "languages"}
+{"text": "Lithuanian Grammar and Conversation Practice", "label": "languages"}
+{"text": "Basque Language and Cultural Insights", "label": "languages"}
+{"text": "Breton Language and Cultural Studies", "label": "languages"}
+{"text": "Welsh Language and Cultural Overview", "label": "languages"}
+{"text": "Scottish Gaelic Language and History Basics", "label": "languages"}
+{"text": "Irish Language and Cultural Insights", "label": "languages"}
+{"text": "Cornish Language and Cultural Studies", "label": "languages"}
+{"text": "Manx Language and Cultural Overview", "label": "languages"}
+{"text": "English Grammar for Non-Native Speakers", "label": "languages"}
+{"text": "English Idioms and Colloquial Expressions", "label": "languages"}
+{"text": "English Vocabulary Building and Testing", "label": "languages"}
+{"text": "English Conversation and Debate Skills", "label": "languages"}
+{"text": "English Writing and Composition Techniques", "label": "languages"}
+{"text": "English Pronunciation and Accent Reduction", "label": "languages"}
+{"text": "Introduction to Programming Languages Paradigms", "label": "languages"}
+{"text": "Understanding Language Syntax and Grammar Rules", "label": "languages"}
+{"text": "Learning the Basics of Natural Language Processing", "label": "languages"}
+{"text": "Programming Language Ethics and Coding Standards", "label": "languages"}
+{"text": "Formal Language Theory and Automata", "label": "languages"}
+{"text": "Human-Computer Interaction and User Interface Design", "label": "languages"}
+{"text": "Computer Assisted Language Learning Techniques", "label": "languages"}
+{"text": "Multilingual Support and Text Processing", "label": "languages"}
+{"text": "Language Modeling and Predictive Text Analysis", "label": "languages"}
+{"text": "Machine Translation and Language Generation", "label": "languages"}
+{"text": "Language and Culture Understanding in AI", "label": "languages"}
+{"text": "Natural Language Generation and Summarization", "label": "languages"}
+{"text": "Understanding Language Evolution and Variation", "label": "languages"}
+{"text": "Language Acquisition and Learning Theories", "label": "languages"}
+{"text": "Speech Recognition and Synthesis Techniques", "label": "languages"}
+{"text": "Machine Learning for Natural Language Processing", "label": "languages"}
+{"text": "Deep Learning for Language Understanding", "label": "languages"}
+{"text": "Sentiment Analysis and Emotional Intelligence", "label": "languages"}
+{"text": "Language Translation and Interpretation Methods", "label": "languages"}
+{"text": "Computer Assisted Language Testing Techniques", "label": "languages"}
+{"text": "Language and Identity in Multilingual Communities", "label": "languages"}
+{"text": "Natural Language Processing for Sentiment Analysis", "label": "languages"}
+{"text": "Understanding Language in Social Media Contexts", "label": "languages"}
+{"text": "Automated Language Evaluation Systems", "label": "languages"}
+{"text": "Machine Translation for Specialized Domains", "label": "languages"}
+{"text": "Language and Power Dynamics in Communication", "label": "languages"}
+{"text": "Understanding Multimodal Language Processing", "label": "languages"}
+{"text": "Deep Learning for Language Generation Tasks", "label": "languages"}
+{"text": "Natural Language Interface Design Principles", "label": "languages"}
+{"text": "Language and Emotion in Human-Computer Interaction", "label": "languages"}
+{"text": "Understanding Language in Online Communities", "label": "languages"}
+{"text": "Machine Learning for Human Language Technologies", "label": "languages"}
+{"text": "Multimodal Language Processing Techniques", "label": "languages"}
+{"text": "Language and Culture in Human-Computer Interaction", "label": "languages"}
+{"text": "Automated Language Generation and Summarization", "label": "languages"}
+{"text": "Introduction to Linguistics Basics", "label": "languages"}
+{"text": "English Grammar and Sentence Structure Fundamentals", "label": "languages"}
+{"text": "French Vocabulary and Pronunciation for Beginners", "label": "languages"}
+{"text": "Italian Language and Culture Studies", "label": "languages"}
+{"text": "Spanish Conversation and Fluency Exercises", "label": "languages"}
+{"text": "German Language and Grammar Review", "label": "languages"}
+{"text": "Chinese Characters and Script Writing System", "label": "languages"}
+{"text": "Basic Computer Programming in Python", "label": "languages"}
+{"text": "Introduction to JavaScript Programming Principles", "label": "languages"}
+{"text": "Python Data Structures and Algorithms", "label": "languages"}
+{"text": "HTML and CSS Web Development Fundamentals", "label": "languages"}
+{"text": "Digital Marketing and Social Media Strategy", "label": "languages"}
+{"text": "Advanced Excel Formulas and Functions", "label": "languages"}
+{"text": "Microsoft Office Suite and Productivity Tools", "label": "languages"}
+{"text": "Data Analysis and Interpretation in Statistics", "label": "languages"}
+{"text": "Data Visualization and Presentation Techniques", "label": "languages"}
+{"text": "Artificial Intelligence and Robotics Engineering", "label": "languages"}
+{"text": "Computer Networks and Cybersecurity Fundamentals", "label": "languages"}
+{"text": "Web Development with PHP and MySQL", "label": "languages"}
+{"text": "Full Stack Development with JavaScript Frameworks", "label": "languages"}
+{"text": "Cloud Computing and Virtualization Technologies", "label": "languages"}
+{"text": "Database Management and Design Principles", "label": "languages"}
+{"text": "Environmental Science and Sustainability Studies", "label": "languages"}
+{"text": "Business Communication and Presentation Skills", "label": "languages"}
+{"text": "Project Management and Leadership Techniques", "label": "languages"}
+{"text": "Financial Analysis and Accounting Fundamentals", "label": "languages"}
+{"text": "Introduction to Painting Techniques and Materials", "label": "arts_humanities"}
+{"text": "Art History from Ancient Greece to Modernism", "label": "arts_humanities"}
+{"text": "Creative Writing for Short Story and Poetry", "label": "arts_humanities"}
+{"text": "Understanding Photography as a Visual Medium", "label": "arts_humanities"}
+{"text": "The Art of Music Production and Composition", "label": "arts_humanities"}
+{"text": "Understanding Film Narrative and Storytelling", "label": "arts_humanities"}
+{"text": "Introduction to Dance and Movement Theory", "label": "arts_humanities"}
+{"text": "Understanding Theater and Performance Arts", "label": "arts_humanities"}
+{"text": "Exploring the World of Graphic Design", "label": "arts_humanities"}
+{"text": "An Introduction to Music Theory and Harmony", "label": "arts_humanities"}
+{"text": "The History of Opera and Musical Theater", "label": "arts_humanities"}
+{"text": "Understanding the Art of Sculpture and Installation", "label": "arts_humanities"}
+{"text": "Exploring the World of Print Making and Lithography", "label": "arts_humanities"}
+{"text": "The Art of Dance Choreography and Direction", "label": "arts_humanities"}
+{"text": "Understanding the Role of Music in Film", "label": "arts_humanities"}
+{"text": "An Introduction to Fashion Design and Merchandising", "label": "arts_humanities"}
+{"text": "The Art of Film Editing and Post Production", "label": "arts_humanities"}
+{"text": "Understanding the Role of Art in Society", "label": "arts_humanities"}
+{"text": "The History of Jazz and American Music", "label": "arts_humanities"}
+{"text": "Introduction to Ceramics and Pottery Techniques", "label": "arts_humanities"}
+{"text": "Exploring the World of Digital Art and Animation", "label": "arts_humanities"}
+{"text": "The Art of Playwriting and Screenwriting", "label": "arts_humanities"}
+{"text": "Understanding the Impact of Technology on Art", "label": "arts_humanities"}
+{"text": "Introduction to Theater Directing and Producing", "label": "arts_humanities"}
+{"text": "The History of Photography and Its Development", "label": "arts_humanities"}
+{"text": "An Introduction to Voice Over Acting and Dubbing", "label": "arts_humanities"}
+{"text": "Understanding the Art of Film Scoring and Sound Design", "label": "arts_humanities"}
+{"text": "The Art of Costume Design and Wardrobe Management", "label": "arts_humanities"}
+{"text": "Exploring the World of Music Therapy and Psychology", "label": "arts_humanities"}
+{"text": "Introduction to Set Design and Construction", "label": "arts_humanities"}
+{"text": "The History of Dance and Its Cultural Significance", "label": "arts_humanities"}
+{"text": "Understanding the Art of Lighting and Sound in Film", "label": "arts_humanities"}
+{"text": "The Art of Music Management and Promotion", "label": "arts_humanities"}
+{"text": "Exploring the World of Video Game Design and Development", "label": "arts_humanities"}
+{"text": "Introduction to Museum Studies and Curation", "label": "arts_humanities"}
+{"text": "The History of Architecture and Its Influence on Art", "label": "arts_humanities"}
+{"text": "Introduction to Music Theory and Composition Techniques", "label": "arts_humanities"}
+{"text": "Art History: Renaissance to Modern Period", "label": "arts_humanities"}
+{"text": "Understanding the Principles of Photography and Lighting", "label": "arts_humanities"}
+{"text": "Creative Writing: Short Story and Poetry Workshops", "label": "arts_humanities"}
+{"text": "Exploring the Art of Film and Cinematography", "label": "arts_humanities"}
+{"text": "The History and Philosophy of Western Art", "label": "arts_humanities"}
+{"text": "An Introduction to Graphic Design Principles Basics", "label": "arts_humanities"}
+{"text": "The World of Theatre and Playwriting", "label": "arts_humanities"}
+{"text": "Understanding the Basics of Painting and Brushwork", "label": "arts_humanities"}
+{"text": "Exploring the History and Culture of Jazz Music", "label": "arts_humanities"}
+{"text": "The Art of Dance and Choreography", "label": "arts_humanities"}
+{"text": "Literary Analysis: Novels and Short Stories", "label": "arts_humanities"}
+{"text": "Understanding the Principles of Architecture and Design", "label": "arts_humanities"}
+{"text": "Introduction to the World of Sculpture and Installations", "label": "arts_humanities"}
+{"text": "The Art of Storytelling: Screenwriting and Film", "label": "arts_humanities"}
+{"text": "Understanding the Basics of Graphic Novels and Comics", "label": "arts_humanities"}
+{"text": "The Power of Visual Communications and Branding", "label": "arts_humanities"}
+{"text": "Exploring the History and Evolution of Fashion Design", "label": "arts_humanities"}
+{"text": "The Art of Poetry and Spoken Word Performance", "label": "arts_humanities"}
+{"text": "Understanding the Fundamentals of Printmaking Techniques", "label": "arts_humanities"}
+{"text": "Creative Writing for Young Adults: Fiction and Non-Fiction", "label": "arts_humanities"}
+{"text": "Introduction to Digital Photography Techniques and Editing", "label": "arts_humanities"}
+{"text": "The History and Impact of Social Movements in Art", "label": "arts_humanities"}
+{"text": "Understanding the Principles of Mixed Media Collage", "label": "arts_humanities"}
+{"text": "Introduction to the Art of Drawing and Sketching", "label": "arts_humanities"}
+{"text": "Exploring the World of Museum Studies and Curation", "label": "arts_humanities"}
+{"text": "The Art of Songwriting and Music Production", "label": "arts_humanities"}
+{"text": "Understanding the Basics of Watercolor Painting Techniques", "label": "arts_humanities"}
+{"text": "The History and Development of Video Games as Art", "label": "arts_humanities"}
+{"text": "Introduction to the World of Fashion Marketing and Branding", "label": "arts_humanities"}
+{"text": "Exploring the Art of Print Journalism and Writing", "label": "arts_humanities"}
+{"text": "Understanding the Fundamentals of Ceramics and Pottery", "label": "arts_humanities"}
+{"text": "Creative Writing for Business: Effective Communication and Storytelling", "label": "arts_humanities"}
+{"text": "Introduction to Painting Techniques and Color Theory", "label": "arts_humanities"}
+{"text": "Art History from Ancient Civilizations to Modern Era", "label": "arts_humanities"}
+{"text": "Exploring the World of Photography as Art Form", "label": "arts_humanities"}
+{"text": "Creative Writing Workshop: Short Stories and Poetry", "label": "arts_humanities"}
+{"text": "Understanding the Basics of Music Composition", "label": "arts_humanities"}
+{"text": "Introduction to Film Studies: History and Analysis", "label": "arts_humanities"}
+{"text": "The Art of Dance: Movement and Expression", "label": "arts_humanities"}
+{"text": "Historical Context of Literature and Cultural Significance", "label": "arts_humanities"}
+{"text": "Graphic Design Fundamentals: Visual Communication", "label": "arts_humanities"}
+{"text": "Music Appreciation: Understanding Various Genres and Styles", "label": "arts_humanities"}
+{"text": "The Psychology of Aesthetics and Beauty Perception", "label": "arts_humanities"}
+{"text": "Introduction to Theater and Performance Arts", "label": "arts_humanities"}
+{"text": "Art Appreciation: Understanding Styles and Movements", "label": "arts_humanities"}
+{"text": "Creative Nonfiction Writing: Personal Essays and Memoirs", "label": "arts_humanities"}
+{"text": "Understanding the Impact of Technology on Arts", "label": "arts_humanities"}
+{"text": "The Role of Art in Society and Culture", "label": "arts_humanities"}
+{"text": "Introduction to Architecture and Building Design", "label": "arts_humanities"}
+{"text": "Literary Theory and Critical Analysis", "label": "arts_humanities"}
+{"text": "Understanding the History of Fashion and Design", "label": "arts_humanities"}
+{"text": "Introduction to Musical Instrument: Theory and Practice", "label": "arts_humanities"}
+{"text": "Creative Writing for Children: Storytelling and Imagination", "label": "arts_humanities"}
+{"text": "The Business Side of Arts: Marketing and Management", "label": "arts_humanities"}
+{"text": "Exploring the World of Sculpture and Installation Art", "label": "arts_humanities"}
+{"text": "Introduction to Printmaking and Design Techniques", "label": "arts_humanities"}
+{"text": "The Art of Storytelling: Narrative and Dramatic Structure", "label": "arts_humanities"}
+{"text": "Understanding the Cultural Significance of Iconic Artworks", "label": "arts_humanities"}
+{"text": "Introduction to Media Studies: Film and Television", "label": "arts_humanities"}
+{"text": "Art Therapy: Using Creative Expression for Healing", "label": "arts_humanities"}
+{"text": "Introduction to Video Production and Editing", "label": "arts_humanities"}
+{"text": "Understanding the History of Visual Arts and Culture", "label": "arts_humanities"}
+{"text": "The Role of Arts in Education and Community", "label": "arts_humanities"}
+{"text": "Creative Writing for Business: Communication and Marketing", "label": "arts_humanities"}
+{"text": "Understanding the Art of Choreography and Dance", "label": "arts_humanities"}
+{"text": "Introduction to Digital Media and Visual Effects", "label": "arts_humanities"}
+{"text": "The Art of Time Management for Creative Projects", "label": "arts_humanities"}
+{"text": "Understanding Shakespeare's Tragedies and Comedies", "label": "arts_humanities"}
+{"text": "Introduction to Photography and Composition", "label": "arts_humanities"}
+{"text": "Survey of Modern and Contemporary Art", "label": "arts_humanities"}
+{"text": "Appreciation and Analysis of Classical Music", "label": "arts_humanities"}
+{"text": "Creative Writing for Fiction and Nonfiction", "label": "arts_humanities"}
+{"text": "Introduction to Sculpture and 3D Art", "label": "arts_humanities"}
+{"text": "Theories of Art and Aesthetics", "label": "arts_humanities"}
+{"text": "Understanding Greek and Roman Mythology", "label": "arts_humanities"}
+{"text": "Introduction to Music Theory and History", "label": "arts_humanities"}
+{"text": "Film Analysis and Criticism", "label": "arts_humanities"}
+{"text": "Creative Expression through Dance and Movement", "label": "arts_humanities"}
+{"text": "Survey of World Arts and Cultures", "label": "arts_humanities"}
+{"text": "Introduction to Journalism and Media Studies", "label": "arts_humanities"}
+{"text": "Understanding the Works of William Shakespeare", "label": "arts_humanities"}
+{"text": "Introduction to Architecture and Urban Planning", "label": "arts_humanities"}
+{"text": "Creative Writing for Screenplays and Plays", "label": "arts_humanities"}
+{"text": "Appreciation and Analysis of Jazz Music", "label": "arts_humanities"}
+{"text": "Introduction to Graphic Design and Visual Communication", "label": "arts_humanities"}
+{"text": "Survey of African American Literature and Arts", "label": "arts_humanities"}
+{"text": "Introduction to Theatrical Lighting and Sound Design", "label": "arts_humanities"}
+{"text": "Understanding the Impressionist and Postimpressionist Movements", "label": "arts_humanities"}
+{"text": "Creative Expression through Music and Sound", "label": "arts_humanities"}
+{"text": "Introduction to Film and Video Production", "label": "arts_humanities"}
+{"text": "Appreciation and Analysis of Opera and Classical Music", "label": "arts_humanities"}
+{"text": "The Art of Storytelling through Visual Arts", "label": "arts_humanities"}
+{"text": "Understanding the Works of Frida Kahlo and Diego Rivera", "label": "arts_humanities"}
+{"text": "Creative Writing for Young Adults and Children", "label": "arts_humanities"}
+{"text": "Survey of Women's Studies and Feminist Theory", "label": "arts_humanities"}
+{"text": "Introduction to Fashion and Costume Design", "label": "arts_humanities"}
+{"text": "Introduction to Environmental and Ecological Art", "label": "arts_humanities"}
+{"text": "Understanding the Symbolism and Motifs in Art", "label": "arts_humanities"}
+{"text": "Creative Expression through Theater and Performance", "label": "arts_humanities"}
+{"text": "Survey of Asian Arts and Cultures", "label": "arts_humanities"}
+{"text": "Introduction to Museum Studies and Curatorial Work", "label": "arts_humanities"}
+{"text": "Understanding the Concept of Identity in Art", "label": "arts_humanities"}
+{"text": "Appreciation and Analysis of Latin American Music", "label": "arts_humanities"}
+{"text": "Creative Writing for Poetry and Spoken Word", "label": "arts_humanities"}
+{"text": "Introduction to Arts Management and Administration", "label": "arts_humanities"}
+{"text": "Understanding the Psychology and History of Art", "label": "arts_humanities"}
+{"text": "Introduction to Art History", "label": "arts_humanities"}
+{"text": "The Art of Painting Watercolor", "label": "arts_humanities"}
+{"text": "Understanding Theater Production Techniques", "label": "arts_humanities"}
+{"text": "Creative Writing for Novelists", "label": "arts_humanities"}
+{"text": "Film and Television Production Studies", "label": "arts_humanities"}
+{"text": "Graphic Design Course Fundamentals", "label": "arts_humanities"}
+{"text": "Photography Skills for Beginners", "label": "arts_humanities"}
+{"text": "Introduction to Music Composition", "label": "arts_humanities"}
+{"text": "Poetry Writing and Performance", "label": "arts_humanities"}
+{"text": "The World of Dance History", "label": "arts_humanities"}
+{"text": "Creative Storytelling Techniques", "label": "arts_humanities"}
+{"text": "Art Criticism and Analysis", "label": "arts_humanities"}
+{"text": "Digital Photography and Editing", "label": "arts_humanities"}
+{"text": "Creative Writing for Children", "label": "arts_humanities"}
+{"text": "Introduction to Acting Techniques", "label": "arts_humanities"}
+{"text": "Introduction to Printmaking Techniques", "label": "arts_humanities"}
+{"text": "Screenwriting for Film and TV", "label": "arts_humanities"}
+{"text": "The Art of Drawing and Illustration", "label": "arts_humanities"}
+{"text": "Historical Music Appreciation", "label": "arts_humanities"}
+{"text": "Introduction to Playwriting", "label": "arts_humanities"}
+{"text": "Digital Media and Visual Arts", "label": "arts_humanities"}
+{"text": "Writing for Magazine and Newspaper", "label": "arts_humanities"}
+{"text": "The Art of Weaving and Textiles", "label": "arts_humanities"}
+{"text": "The Art of Wood Carving", "label": "arts_humanities"}
+{"text": "Understanding Theater Directing", "label": "arts_humanities"}
+{"text": "Introduction to Fashion Design", "label": "arts_humanities"}
+{"text": "Graphic Novel Storytelling", "label": "arts_humanities"}
+{"text": "The History of Photography", "label": "arts_humanities"}
+{"text": "Introduction to Film Editing", "label": "arts_humanities"}
+{"text": "The Art of Sculpture Casting", "label": "arts_humanities"}
+{"text": "Creative Nonfiction Writing", "label": "arts_humanities"}
+{"text": "Introduction to Ceramics", "label": "arts_humanities"}
+{"text": "Understanding Stage Management", "label": "arts_humanities"}
+{"text": "The Art of Mosaic Making", "label": "arts_humanities"}
+{"text": "Digital Illustration and Animation", "label": "arts_humanities"}
+{"text": "Introduction to Play Analysis", "label": "arts_humanities"}
+{"text": "The History of Dance", "label": "arts_humanities"}
+{"text": "Introduction to Painting Methods and Mediums", "label": "arts_humanities"}
+{"text": "Western Art Movements: Renaissance to Modernism", "label": "arts_humanities"}
+{"text": "Understanding Sculpture Styles and Techniques", "label": "arts_humanities"}
+{"text": "Modern and Contemporary Art Analysis", "label": "arts_humanities"}
+{"text": "Appreciating Photography as an Art Form", "label": "arts_humanities"}
+{"text": "The Art of Printmaking: Processes and Designs", "label": "arts_humanities"}
+{"text": "Exploring the History of Film as an Art", "label": "arts_humanities"}
+{"text": "Introduction to Graphic Design Principles", "label": "arts_humanities"}
+{"text": "Understanding Architecture as Visual Art", "label": "arts_humanities"}
+{"text": "Introduction to Dance Theory and History", "label": "arts_humanities"}
+{"text": "Music Appreciation for the Non-Musician", "label": "arts_humanities"}
+{"text": "Understanding Jazz and Its Impact on Music", "label": "arts_humanities"}
+{"text": "The Role of Theater in Modern Society", "label": "arts_humanities"}
+{"text": "Introduction to Creative Writing Techniques", "label": "arts_humanities"}
+{"text": "Understanding the Role of Poetry in Society", "label": "arts_humanities"}
+{"text": "Appreciating the Art of Music Composition", "label": "arts_humanities"}
+{"text": "The History of Opera and Its Evolution", "label": "arts_humanities"}
+{"text": "Exploring the World of Musical Theater", "label": "arts_humanities"}
+{"text": "Introduction to Playwriting and Scriptwriting", "label": "arts_humanities"}
+{"text": "Understanding the Art of Acting Techniques", "label": "arts_humanities"}
+{"text": "Appreciating the Beauty of Dance Choreography", "label": "arts_humanities"}
+{"text": "Introduction to Art History: Ancient Civilizations", "label": "arts_humanities"}
+{"text": "The Art of Storytelling Through Visual Media", "label": "arts_humanities"}
+{"text": "Exploring the World of Digital Art", "label": "arts_humanities"}
+{"text": "Understanding the Impact of Social Media on Art", "label": "arts_humanities"}
+{"text": "Introduction to Folk and Traditional Art Forms", "label": "arts_humanities"}
+{"text": "Appreciating the Art of Fashion Design", "label": "arts_humanities"}
+{"text": "Understanding the Role of Museums in Society", "label": "arts_humanities"}
+{"text": "The History of Book Illustration and Design", "label": "arts_humanities"}
+{"text": "Introduction to Animation Techniques and Styles", "label": "arts_humanities"}
+{"text": "Understanding the Art of Puppetry and Marionettes", "label": "arts_humanities"}
+{"text": "The Role of Arts in Therapeutic Settings", "label": "arts_humanities"}
+{"text": "Introduction to Painting Techniques for Acrylic Painters", "label": "arts_humanities"}
+{"text": "Exploring Modern Dance Forms and Styles", "label": "arts_humanities"}
+{"text": "Understanding the World of Poetry and its Elements", "label": "arts_humanities"}
+{"text": "Photography Basics and Composition Techniques", "label": "arts_humanities"}
+{"text": "The History of Film and its Evolution", "label": "arts_humanities"}
+{"text": "Understanding the Principles of Music Composition", "label": "arts_humanities"}
+{"text": "Introduction to Sculpting Materials and Tools", "label": "arts_humanities"}
+{"text": "Appreciation of Jazz Music and its Legends", "label": "arts_humanities"}
+{"text": "Exploring the Elements of Fiction Writing", "label": "arts_humanities"}
+{"text": "Introduction to Watercolor Painting Methods", "label": "arts_humanities"}
+{"text": "Understanding the Art of Storytelling through Film", "label": "arts_humanities"}
+{"text": "The Life and Work of Vincent van Gogh", "label": "arts_humanities"}
+{"text": "Understanding the Basics of Theater Production", "label": "arts_humanities"}
+{"text": "Introduction to Digital Photography Editing", "label": "arts_humanities"}
+{"text": "Exploring the World of Traditional Music Instruments", "label": "arts_humanities"}
+{"text": "Understanding the Principles of Painting Color Theory", "label": "arts_humanities"}
+{"text": "The Impact of Advertising on Society and Culture", "label": "arts_humanities"}
+{"text": "Introduction to Printmaking Techniques and Materials", "label": "arts_humanities"}
+{"text": "Appreciation of the Classical Music Genre", "label": "arts_humanities"}
+{"text": "Understanding the Basics of Video Editing", "label": "arts_humanities"}
+{"text": "Exploring the Art of Calligraphy and Handwriting", "label": "arts_humanities"}
+{"text": "Understanding the Elements of Dance Choreography", "label": "arts_humanities"}
+{"text": "Introduction to Film Directing and Scriptwriting", "label": "arts_humanities"}
+{"text": "The History and Evolution of Rock Music", "label": "arts_humanities"}
+{"text": "Understanding the Basics of Stage Design", "label": "arts_humanities"}
+{"text": "Introduction to Print Design and Visual Identity", "label": "arts_humanities"}
+{"text": "Understanding the Principles of Writing for Children", "label": "arts_humanities"}
+{"text": "Introduction to Theater Acting Techniques and Methods", "label": "arts_humanities"}
+{"text": "Appreciation of the Pop Music Genre and its Influence", "label": "arts_humanities"}
+{"text": "Understanding the Basics of Event Planning and Management", "label": "arts_humanities"}
+{"text": "Introduction to Painting Techniques", "label": "arts_humanities"}
+{"text": "Understanding the Elements of Art", "label": "arts_humanities"}
+{"text": "Analyzing Modern Art Movements", "label": "arts_humanities"}
+{"text": "Art and Architecture of Ancient Greece", "label": "arts_humanities"}
+{"text": "Exploring Expressionism in Visual Arts", "label": "arts_humanities"}
+{"text": "Appreciating the Work of Famous Painters", "label": "arts_humanities"}
+{"text": "Understanding the Principles of Color Theory", "label": "arts_humanities"}
+{"text": "The Evolution of Film as an Art Form", "label": "arts_humanities"}
+{"text": "Financial Statement Analysis for Business Decision Making", "label": "business"}
+{"text": "Marketing Strategies for Small Medium Enterprises (SMEs)", "label": "business"}
+{"text": "Operations Management in Supply Chain Optimization", "label": "business"}
+{"text": "Fundamental Accounting Principles for Business Owners", "label": "business"}
+{"text": "Business Ethics in Leadership and Governance", "label": "business"}
+{"text": "Global Market Research for Exporters and Importers", "label": "business"}
+{"text": "Project Management with Agile Methodologies Basics", "label": "business"}
+{"text": "Digital Business Models for Startups and Scale-ups", "label": "business"}
+{"text": "Management Accounting for Performance Evaluation Metrics", "label": "business"}
+{"text": "Corporate Law for Business Owners and Directors", "label": "business"}
+{"text": "Leadership Development through Emotional Intelligence Training", "label": "business"}
+{"text": "Product Lifecycle Management for Manufacturers and Producers", "label": "business"}
+{"text": "International Trade Regulations for Exporters and Importers", "label": "business"}
+{"text": "Risk Management in Business and Finance Sector", "label": "business"}
+{"text": "Business Process Reengineering for Operational Efficiency", "label": "business"}
+{"text": "Time Management for Business Professionals and Entrepreneurs", "label": "business"}
+{"text": "Entrepreneurship and Small Business Management Course", "label": "business"}
+{"text": "Financial Planning and Control for Business Growth", "label": "business"}
+{"text": "Sales Management Strategies for Success", "label": "business"}
+{"text": "Business Analytics with Microsoft Excel and Tools", "label": "business"}
+{"text": "Customer Relationship Management (CRM) Fundamentals", "label": "business"}
+{"text": "Global Logistics and Transportation Management", "label": "business"}
+{"text": "Strategic Human Resource Management for Business", "label": "business"}
+{"text": "Business Information Systems and Technology Management", "label": "business"}
+{"text": "Entrepreneurial Marketing for New Ventures", "label": "business"}
+{"text": "Business Valuation and Mergers and Acquisition", "label": "business"}
+{"text": "E-Commerce and Digital Marketing for Business Owners", "label": "business"}
+{"text": "International Financial Reporting Standards (IFRS)", "label": "business"}
+{"text": "Business Communication Skills for Professional Development", "label": "business"}
+{"text": "Supply Chain Management for Retailers and Manufacturers", "label": "business"}
+{"text": "Innovation and Creativity in Business and Entrepreneurship", "label": "business"}
+{"text": "Entrepreneurship Fundamentals for Students and Beginners", "label": "business"}
+{"text": "Business Plan Development for Startups and Entrepreneurs", "label": "business"}
+{"text": "Marketing Research and Data Analysis for Businesses", "label": "business"}
+{"text": "Digital Transformation for Business Competitiveness", "label": "business"}
+{"text": "Introduction to Entrepreneurship and Small Business Management", "label": "business"}
+{"text": "Starting a Successful Online Business in E-commerce", "label": "business"}
+{"text": "Digital Marketing Strategies for Small and Medium Enterprises", "label": "business"}
+{"text": "Business Planning and Strategy Development Fundamentals", "label": "business"}
+{"text": "Financial Management and Budgeting for Entrepreneurs", "label": "business"}
+{"text": "Human Resource Management and Employee Development", "label": "business"}
+{"text": "Effective Time Management and Productivity Techniques", "label": "business"}
+{"text": "Leadership Development and Team Building Fundamentals", "label": "business"}
+{"text": "Market Research and Analysis for Business Decisions", "label": "business"}
+{"text": "Global Business and International Trade Principles", "label": "business"}
+{"text": "Supply Chain Management and Logistics Optimization", "label": "business"}
+{"text": "Business Ethics and Corporate Social Responsibility", "label": "business"}
+{"text": "Data-Driven Decision Making and Business Analytics", "label": "business"}
+{"text": "Customer Service and Relationship Management Techniques", "label": "business"}
+{"text": "Communication Skills for Business Professionals", "label": "business"}
+{"text": "Innovation and Creativity in Business Problem-Solving", "label": "business"}
+{"text": "Risk Management and Business Continuity Planning", "label": "business"}
+{"text": "Sustainability and Environmental Responsibility in Business", "label": "business"}
+{"text": "Intellectual Property and Patent Law Basics", "label": "business"}
+{"text": "Business Law and Regulations in the US", "label": "business"}
+{"text": "International Trade Agreements and Tariffs", "label": "business"}
+{"text": "Market Trend Analysis and Predictive Modeling", "label": "business"}
+{"text": "Business Operations Management and Process Improvement", "label": "business"}
+{"text": "Sales and Sales Strategy Development Techniques", "label": "business"}
+{"text": "Event Planning and Management for Business Events", "label": "business"}
+{"text": "Conflict Resolution and Negotiation Skills for Business", "label": "business"}
+{"text": "Public Speaking and Presentation Techniques for Business", "label": "business"}
+{"text": "Business Writing and Report Creation Fundamentals", "label": "business"}
+{"text": "Graphic Design and Visual Branding for Business", "label": "business"}
+{"text": "Video Production and Storytelling for Business", "label": "business"}
+{"text": "SEO and Online Search Engine Marketing Fundamentals", "label": "business"}
+{"text": "Web Development and E-commerce Platforms", "label": "business"}
+{"text": "Cybersecurity and Data Protection for Businesses", "label": "business"}
+{"text": "Social Media Marketing and Online Community Building", "label": "business"}
+{"text": "Business Intelligence and Data Visualization Techniques", "label": "business"}
+{"text": "Accounting and Financial Reporting for Small Businesses", "label": "business"}
+{"text": "Accounting Fundamentals: Understanding Financial Statements", "label": "business"}
+{"text": "Business Communication: Verbal and Written Skills", "label": "business"}
+{"text": "Marketing Research Methods for Business Decision Making", "label": "business"}
+{"text": "Financial Management for Small Business Owners", "label": "business"}
+{"text": "Entrepreneurship: Starting and Running a Successful Venture", "label": "business"}
+{"text": "International Business: Global Market Strategies", "label": "business"}
+{"text": "Human Resource Management: Recruitment and Development", "label": "business"}
+{"text": "Financial Analysis: Interpreting Financial Data", "label": "business"}
+{"text": "Supply Chain Management: Logistics and Operations", "label": "business"}
+{"text": "Time Management and Productivity Techniques", "label": "business"}
+{"text": "Risk Management Strategies for Business Success", "label": "business"}
+{"text": "E-Marketing: Social Media and Online Advertising", "label": "business"}
+{"text": "Business Plan Development: From Idea to Reality", "label": "business"}
+{"text": "Leadership Skills for Effective Team Management", "label": "business"}
+{"text": "Cross-Cultural Communication for Global Business", "label": "business"}
+{"text": "Financial Planning for Business Growth", "label": "business"}
+{"text": "Operational Control and Quality Management", "label": "business"}
+{"text": "Data-Driven Decision Making for Business", "label": "business"}
+{"text": "Marketing Strategy: Building Brand Awareness", "label": "business"}
+{"text": "Human Capital Development for Business Success", "label": "business"}
+{"text": "Strategic Planning for Small Business Growth", "label": "business"}
+{"text": "Digital Marketing: SEO and Content Marketing", "label": "business"}
+{"text": "Project Management: Tools and Techniques", "label": "business"}
+{"text": "Business Process Improvement: Efficiency and Effectiveness", "label": "business"}
+{"text": "Business Law: Contracts and Intellectual Property", "label": "business"}
+{"text": "Entrepreneurial Finance: Funding and Investment Options", "label": "business"}
+{"text": "Global Market Trends and Economic Analysis", "label": "business"}
+{"text": "Employee Engagement and Motivation Strategies", "label": "business"}
+{"text": "Financial Reporting and Tax Compliance", "label": "business"}
+{"text": "Marketing Mix: Product, Price, Place, and Promotion", "label": "business"}
+{"text": "Business Continuity Planning and Disaster Recovery", "label": "business"}
+{"text": "E-commerce: Online Store Management and Operations", "label": "business"}
+{"text": "Business Writing and Public Speaking Skills", "label": "business"}
+{"text": "Change Management: Adapting to Business Changes", "label": "business"}
+{"text": "Introduction to Entrepreneurship and Small Business Ownership", "label": "business"}
+{"text": "Basic Financial Management and Record-Keeping for Startups", "label": "business"}
+{"text": "Marketing Strategies for New and Existing Businesses", "label": "business"}
+{"text": "Effective Communication and Public Speaking in Business", "label": "business"}
+{"text": "Business Planning and Strategy for Success", "label": "business"}
+{"text": "Understanding the World of E-commerce and Online Sales", "label": "business"}
+{"text": "Introduction to Digital Marketing and Advertising", "label": "business"}
+{"text": "Creating a Business Plan and Pitch Deck", "label": "business"}
+{"text": "Financial Analysis and Reporting for Decision Making", "label": "business"}
+{"text": "Leadership Styles and Business Management Techniques", "label": "business"}
+{"text": "Understanding Business Ethics and Corporate Social Responsibility", "label": "business"}
+{"text": "Introduction to Business Law and Governance", "label": "business"}
+{"text": "Data Analysis and Business Intelligence Techniques", "label": "business"}
+{"text": "Introduction to Financial Markets and Investments", "label": "business"}
+{"text": "Understanding the Role of Financial Accounting in Business", "label": "business"}
+{"text": "Creating a Sales Strategy and Business Development Plan", "label": "business"}
+{"text": "Business Growth and Scaling Strategies for Success", "label": "business"}
+{"text": "Negotiation Skills for Business and Personal Development", "label": "business"}
+{"text": "Time Management and Productivity in the Business World", "label": "business"}
+{"text": "Understanding the Concept of Branding and Reputation", "label": "business"}
+{"text": "The Role of Technology in Business and Innovation", "label": "business"}
+{"text": "Risk Management and Contingency Planning for Business", "label": "business"}
+{"text": "Understanding the World of International Trade and Business", "label": "business"}
+{"text": "Introduction to Business Analytics and Data Science", "label": "business"}
+{"text": "Creating a Digital Marketing Strategy and Campaign", "label": "business"}
+{"text": "Effective Team Building and Collaboration in the Workplace", "label": "business"}
+{"text": "Understanding the Concept of Entrepreneurial Spirit and Mindset", "label": "business"}
+{"text": "Creating a Unique Value Proposition for Your Business", "label": "business"}
+{"text": "Understanding the World of Franchising and Licensing", "label": "business"}
+{"text": "Introduction to Sustainability and Environmental Management in Business", "label": "business"}
+{"text": "Creating a Business Continuity and Disaster Recovery Plan", "label": "business"}
+{"text": "Understanding the Concept of Innovation and Creativity in Business", "label": "business"}
+{"text": "Financial Analysis and Budgeting for Small Businesses", "label": "business"}
+{"text": "Effective Marketing Strategies for Entrepreneurs", "label": "business"}
+{"text": "Business Planning and Development Fundamentals", "label": "business"}
+{"text": "Project Management Techniques and Tools", "label": "business"}
+{"text": "Digital Marketing and Social Media Campaigns", "label": "business"}
+{"text": "Leadership Styles and Conflict Resolution", "label": "business"}
+{"text": "Business Communication Skills and Etiquette", "label": "business"}
+{"text": "Entrepreneurship and Startup Fundamentals", "label": "business"}
+{"text": "Operations Management and Supply Chain Optimization", "label": "business"}
+{"text": "Financial Modeling and Forecasting for Business", "label": "business"}
+{"text": "Market Research and Data Analysis", "label": "business"}
+{"text": "Strategic Management and Business Planning", "label": "business"}
+{"text": "Human Resource Management and Recruitment", "label": "business"}
+{"text": "Risk Management and Insurance for Business", "label": "business"}
+{"text": "E-commerce and Online Business Strategies", "label": "business"}
+{"text": "International Business and Global Trade", "label": "business"}
+{"text": "Entrepreneurial Finance and Funding Options", "label": "business"}
+{"text": "Management Accounting and Financial Reporting", "label": "business"}
+{"text": "Creating a Business Plan and Pitch", "label": "business"}
+{"text": "Business Law and Regulatory Compliance", "label": "business"}
+{"text": "Organizational Behavior and Culture Change", "label": "business"}
+{"text": "Marketing Research and Consumer Behavior", "label": "business"}
+{"text": "Business Analytics and Data Visualization", "label": "business"}
+{"text": "Supply Chain Management and Logistics", "label": "business"}
+{"text": "Sales and Customer Relationship Management", "label": "business"}
+{"text": "Negotiation and Conflict Resolution Skills", "label": "business"}
+{"text": "Digital Transformation and Innovation", "label": "business"}
+{"text": "Corporate Governance and Board Leadership", "label": "business"}
+{"text": "Innovation and Entrepreneurship in Technology", "label": "business"}
+{"text": "Sustainability and Environmental Management", "label": "business"}
+{"text": "Career Development and Professional Networking", "label": "business"}
+{"text": "Business Intelligence and Data-Driven Decision Making", "label": "business"}
+{"text": "Marketing Strategies for Small and Medium-Sized Enterprises", "label": "business"}
+{"text": "Financial Management and Accounting for Business", "label": "business"}
+{"text": "Effective Time Management and Prioritization for Business Leaders", "label": "business"}
+{"text": "Business Plan Writing and Development for Success", "label": "business"}
+{"text": "Leadership and Team Building in the Modern Workplace", "label": "business"}
+{"text": "Strategic Planning and Goal Setting for Organizations", "label": "business"}
+{"text": "Negotiation and Conflict Resolution in Business and Life", "label": "business"}
+{"text": "International Trade and Business Operations for Global Companies", "label": "business"}
+{"text": "Digital Marketing and E-commerce for Business Growth", "label": "business"}
+{"text": "Project Management and Organizational Change for Businesses", "label": "business"}
+{"text": "Understanding Consumer Behavior and Market Trends", "label": "business"}
+{"text": "Human Resource Management and Talent Development", "label": "business"}
+{"text": "Supply Chain Management and Logistics for Efficiency", "label": "business"}
+{"text": "Understanding Financial Statements and Analysis for Decision Making", "label": "business"}
+{"text": "Business Analytics and Data-Driven Decision Making", "label": "business"}
+{"text": "Starting and Growing a Successful Online Business", "label": "business"}
+{"text": "Understanding and Managing Business Risk and Uncertainty", "label": "business"}
+{"text": "The Fundamentals of Business and Business Operations", "label": "business"}
+{"text": "Effective Communication and Interpersonal Skills for Leaders", "label": "business"}
+{"text": "Negotiating and Closing Business Deals in High-Stakes Situations", "label": "business"}
+{"text": "Managing a Remote or Hybrid Workforce for Success", "label": "business"}
+{"text": "Understanding and Adapting to Changing Business Regulations", "label": "business"}
+{"text": "The Role of Innovation in Driving Business Success", "label": "business"}
+{"text": "Creating a Customer-Centric Business Culture and Strategy", "label": "business"}
+{"text": "Business Intelligence and Data Science for Competitive Advantage", "label": "business"}
+{"text": "Effective Change Management and Organizational Transformation", "label": "business"}
+{"text": "Understanding and Managing Business Relationships and Partnerships", "label": "business"}
+{"text": "Developing a Winning Sales Strategy and Pitch", "label": "business"}
+{"text": "The Impact of Technology on Modern Business Operations", "label": "business"}
+{"text": "Managing a Business During Economic downturns and Difficult Times", "label": "business"}
+{"text": "Understanding and Using Metrics to Drive Business Performance", "label": "business"}
+{"text": "The Power of Networking and Building Professional Relationships", "label": "business"}
+{"text": "Developing a Resilient Business Mindset and Strategy", "label": "business"}
+{"text": "The Importance of Diversity and Inclusion in the Workplace", "label": "business"}
+{"text": "Understanding and Managing Business Stress and Burnout", "label": "business"}
+{"text": "Creating a Business Continuity Plan for Success", "label": "business"}
+{"text": "Entrepreneurship Fundamentals for Startup Success", "label": "business"}
+{"text": "Digital Marketing Strategy for Small Businesses", "label": "business"}
+{"text": "Financial Planning and Budgeting for Managers", "label": "business"}
+{"text": "Market Research and Analysis Techniques", "label": "business"}
+{"text": "Customer Relationship Management (CRM) Software", "label": "business"}
+{"text": "Effective Communication in the Workplace", "label": "business"}
+{"text": "Project Management for Business Professionals", "label": "business"}
+{"text": "Business Analytics and Data Interpretation", "label": "business"}
+{"text": "Social Media Marketing and Branding", "label": "business"}
+{"text": "Risk Management and Compliance Regulations", "label": "business"}
+{"text": "Global Business Expansion and Strategy", "label": "business"}
+{"text": "Human Resources Management and Talent Acquisition", "label": "business"}
+{"text": "Time Management and Productivity Tips", "label": "business"}
+{"text": "Innovation and Creativity in Business", "label": "business"}
+{"text": "E-commerce and Online Business Models", "label": "business"}
+{"text": "Trade Show and Event Marketing", "label": "business"}
+{"text": "Business Writing and Presentation Skills", "label": "business"}
+{"text": "Data Security and Cyber Threat Protection", "label": "business"}
+{"text": "Business Plan Writing and Pitching", "label": "business"}
+{"text": "Business Continuity and Disaster Recovery", "label": "business"}
+{"text": "Sales and Account Management Techniques", "label": "business"}
+{"text": "Operations Management for Efficiency and Effectiveness", "label": "business"}
+{"text": "Tax Planning and Compliance for Businesses", "label": "business"}
+{"text": "Recruiting and Hiring Best Practices", "label": "business"}
+{"text": "Business Intelligence and Reporting Tools", "label": "business"}
+{"text": "Marketing Mix and Product Positioning", "label": "business"}
+{"text": "Brand Identity and Reputation Management", "label": "business"}
+{"text": "Mergers and Acquisitions (M&A) Strategies", "label": "business"}
+{"text": "Financial Analysis and Performance Metrics", "label": "business"}
+{"text": "Business Development and Growth Hacking", "label": "business"}
+{"text": "Retail Management and Store Operations", "label": "business"}
+{"text": "Business Process Improvement and Reengineering", "label": "business"}
+{"text": "Employee Engagement and Motivation Techniques", "label": "business"}
+{"text": "Market Entry and Expansion Strategies", "label": "business"}
+{"text": "Business Model Innovation and Disruption", "label": "business"}
+{"text": "Entrepreneurship Fundamentals", "label": "business"}
+{"text": "Accounting for Small Business Owners", "label": "business"}
+{"text": "Marketing Strategies in a Digital Age", "label": "business"}
+{"text": "Business Law and Ethics Basics", "label": "business"}
+{"text": "E-commerce Site Development and Management", "label": "business"}
+{"text": "Financial Analysis and Reporting", "label": "business"}
+{"text": "Supply Chain Logistics and Management", "label": "business"}
+{"text": "Business Communication and Interpersonal Skills", "label": "business"}
+{"text": "Leadership Styles and Effectiveness", "label": "business"}
+{"text": "Human Resource Management Principles", "label": "business"}
+{"text": "Understanding Human Anatomy for Effective Exercise", "label": "health_fitness"}
+{"text": "Introduction to Aerobic Exercise and Cardiovascular Health", "label": "health_fitness"}
+{"text": "Principles of Muscle Strengthening and Resistance Training", "label": "health_fitness"}
+{"text": "Injury Prevention and Management Strategies in Fitness", "label": "health_fitness"}
+{"text": "Nutrition and Meal Planning for Optimal Performance", "label": "health_fitness"}
+{"text": "Stress Management and Mindfulness Techniques in Fitness", "label": "health_fitness"}
+{"text": "Yoga and Pilates for Flexibility and Balance", "label": "health_fitness"}
+{"text": "Understanding Sleep Patterns and Sleep Hygiene", "label": "health_fitness"}
+{"text": "Introduction to Personal Trainers and Coaching", "label": "health_fitness"}
+{"text": "Fitness Testing and Evaluation Methods", "label": "health_fitness"}
+{"text": "Workout Planning and Scheduling Strategies", "label": "health_fitness"}
+{"text": "Goal Setting and Motivation Techniques in Fitness", "label": "health_fitness"}
+{"text": "Understanding Bodyweight Exercises and Calisthenics", "label": "health_fitness"}
+{"text": "High-Intensity Interval Training (HIIT) Methods", "label": "health_fitness"}
+{"text": "Plyometric and Explosive Training Techniques", "label": "health_fitness"}
+{"text": "Agility, Speed, and Quickness Training", "label": "health_fitness"}
+{"text": "Rowing and Other Low-Impact Cardio Exercises", "label": "health_fitness"}
+{"text": "Introduction to Olympic Lifting and Weightlifting", "label": "health_fitness"}
+{"text": "Mobility and Flexibility Exercises for Everyday Life", "label": "health_fitness"}
+{"text": "Core Strengthening and Stability Exercises", "label": "health_fitness"}
+{"text": "Understanding Nutrition Labels and Healthy Eating", "label": "health_fitness"}
+{"text": "Meal Planning for Athletes and High-Performers", "label": "health_fitness"}
+{"text": "Supplements and Sports Nutrition for Fitness", "label": "health_fitness"}
+{"text": "Understanding the Importance of Warm-Up and Cool-Down", "label": "health_fitness"}
+{"text": "Introduction to Kettlebells and Other Accessories", "label": "health_fitness"}
+{"text": "Fitness and Exercise for Older Adults", "label": "health_fitness"}
+{"text": "Mind-Body Connection and Exercise Psychology", "label": "health_fitness"}
+{"text": "Understanding the Importance of Stretching and Foam Rolling", "label": "health_fitness"}
+{"text": "Rowing Machine and Other Cardio Equipment", "label": "health_fitness"}
+{"text": "Introduction to TRX Suspension Training and Gymnastics", "label": "health_fitness"}
+{"text": "Fitness for People with Disabilities or Chronic Illnesses", "label": "health_fitness"}
+{"text": "Understanding Body Composition and Weight Management", "label": "health_fitness"}
+{"text": "Fitness Testing and Evaluation for Older Adults", "label": "health_fitness"}
+{"text": "Introduction to Group Fitness and Class-Based Exercises", "label": "health_fitness"}
+{"text": "Understanding the Importance of Breathing and Relaxation", "label": "health_fitness"}
+{"text": "Yoga and Mindfulness for Stress Relief and Relaxation", "label": "health_fitness"}
+{"text": "Introduction to Healthy Eating for Fitness Enthusiasts", "label": "health_fitness"}
+{"text": "Anatomy of Muscle Groups for Exercise", "label": "health_fitness"}
+{"text": "Yoga for Stress Relief and Flexibility", "label": "health_fitness"}
+{"text": "Understanding Sleep Patterns for Better Recovery", "label": "health_fitness"}
+{"text": "Calorie Counting for Weight Management", "label": "health_fitness"}
+{"text": "Incorporating Running into a Fitness Routine", "label": "health_fitness"}
+{"text": "Bodyweight Exercises for Home Workouts", "label": "health_fitness"}
+{"text": "Understanding Nutrition Labels for Healthy Choices", "label": "health_fitness"}
+{"text": "Creating a Workout Schedule for Busy Schedules", "label": "health_fitness"}
+{"text": "The Benefits of High-Intensity Interval Training", "label": "health_fitness"}
+{"text": "Mindful Eating for Weight Loss Success", "label": "health_fitness"}
+{"text": "Building Core Strength through Core Workouts", "label": "health_fitness"}
+{"text": "Incorporating Balance Exercises into a Routine", "label": "health_fitness"}
+{"text": "Understanding the Importance of Hydration for Fitness", "label": "health_fitness"}
+{"text": "Stretching for Injury Prevention and Flexibility", "label": "health_fitness"}
+{"text": "Nutrition Planning for Athletes and Bodybuilders", "label": "health_fitness"}
+{"text": "The Role of Rest Days in Fitness Recovery", "label": "health_fitness"}
+{"text": "Incorporating Strength Training for Weight Loss", "label": "health_fitness"}
+{"text": "Understanding the Benefits of Meditation for Fitness", "label": "health_fitness"}
+{"text": "Incorporating Flexibility Exercises into a Routine", "label": "health_fitness"}
+{"text": "Understanding the Importance of Post-Workout Nutrition", "label": "health_fitness"}
+{"text": "Creating a Home Gym for Efficient Workouts", "label": "health_fitness"}
+{"text": "The Benefits of Group Fitness and Peer Support", "label": "health_fitness"}
+{"text": "Understanding the Importance of Injury Prevention", "label": "health_fitness"}
+{"text": "Body Fat Percentage: How to Measure and Manage", "label": "health_fitness"}
+{"text": "Creating a Fitness Budget for Long-Term Success", "label": "health_fitness"}
+{"text": "The Role of Mindset in Achieving Fitness Goals", "label": "health_fitness"}
+{"text": "Understanding the Benefits of Functional Training", "label": "health_fitness"}
+{"text": "The Importance of Nutrition Planning for Fitness", "label": "health_fitness"}
+{"text": "Incorporating Cardio Exercises into a Routine", "label": "health_fitness"}
+{"text": "Understanding the Benefits of Foam Rolling Therapy", "label": "health_fitness"}
+{"text": "Building a Stronger Core through Exercises", "label": "health_fitness"}
+{"text": "The Role of Supplements in Fitness Nutrition", "label": "health_fitness"}
+{"text": "Incorporating Balance and Coordination Exercises", "label": "health_fitness"}
+{"text": "Understanding the Importance of Stretching after Workouts", "label": "health_fitness"}
+{"text": "Anatomy of Muscles Used in Strength Training", "label": "health_fitness"}
+{"text": "Understanding Caloric Intake for Weight Loss", "label": "health_fitness"}
+{"text": "Beginner's Guide to Cardiovascular Exercise Safety", "label": "health_fitness"}
+{"text": "Introduction to Yoga for Flexibility and Balance", "label": "health_fitness"}
+{"text": "The Importance of Posture in Daily Life", "label": "health_fitness"}
+{"text": "Creating a Home Workout Routine with Minimal Equipment", "label": "health_fitness"}
+{"text": "Benefits and Risks of High-Intensity Interval Training", "label": "health_fitness"}
+{"text": "The Role of Nutrition in Athletic Performance", "label": "health_fitness"}
+{"text": "Understanding Injury Prevention for Runners and Walkers", "label": "health_fitness"}
+{"text": "Mindfulness and Meditation for Reducing Stress", "label": "health_fitness"}
+{"text": "Understanding the Benefits of Foam Rolling", "label": "health_fitness"}
+{"text": "Designing a Strength Training Program for Beginners", "label": "health_fitness"}
+{"text": "Getting Started with Resistance Band Exercises", "label": "health_fitness"}
+{"text": "Effective Ways to Increase Water Intake Daily", "label": "health_fitness"}
+{"text": "Understanding the Importance of Rest Days in Fitness", "label": "health_fitness"}
+{"text": "Staying Motivated with a Fitness Journal", "label": "health_fitness"}
+{"text": "Creating a Morning Yoga Practice for Energy", "label": "health_fitness"}
+{"text": "The Benefits of Jumping Rope for Cardio Exercise", "label": "health_fitness"}
+{"text": "Introduction to Pilates for Core Strength and Flexibility", "label": "health_fitness"}
+{"text": "Understanding the Concept of Progressive Overload", "label": "health_fitness"}
+{"text": "Getting Started with Outdoor Fitness Activities", "label": "health_fitness"}
+{"text": "Tips for Staying Hydrated During Exercise", "label": "health_fitness"}
+{"text": "Creating a Home Gym on a Budget", "label": "health_fitness"}
+{"text": "The Benefits of Swimming for Exercise and Recovery", "label": "health_fitness"}
+{"text": "Understanding the Importance of Stretching Post-Workout", "label": "health_fitness"}
+{"text": "Designing a Fitness Program for Busy Schedules", "label": "health_fitness"}
+{"text": "Staying Safe with Personal Training and Group Fitness", "label": "health_fitness"}
+{"text": "Understanding the Benefits of HIIT for Weight Loss", "label": "health_fitness"}
+{"text": "Effective Ways to Improve Balance and Coordination", "label": "health_fitness"}
+{"text": "Getting Started with Weightlifting for Beginners", "label": "health_fitness"}
+{"text": "Understanding the Importance of Sleep for Recovery", "label": "health_fitness"}
+{"text": "The Benefits of Cycling for Cardio Exercise", "label": "health_fitness"}
+{"text": "Introduction to Kettlebell Exercises for Strength and Power", "label": "health_fitness"}
+{"text": "Introduction to Weightlifting for Beginners", "label": "health_fitness"}
+{"text": "Basic Nutrition Planning for Fitness", "label": "health_fitness"}
+{"text": "Exercise Routine for Improving Core Strength", "label": "health_fitness"}
+{"text": "Understanding Metabolism and Weight Loss", "label": "health_fitness"}
+{"text": "Mental Health and Fitness Connection", "label": "health_fitness"}
+{"text": "Introduction to Yoga for Flexibility", "label": "health_fitness"}
+{"text": "Running Technique for Injury Prevention", "label": "health_fitness"}
+{"text": "Swimming as a Low-Impact Exercise", "label": "health_fitness"}
+{"text": "High-Intensity Interval Training Benefits", "label": "health_fitness"}
+{"text": "Understanding Muscle Groups and Exercises", "label": "health_fitness"}
+{"text": "Benefits of Pilates for Core Strength", "label": "health_fitness"}
+{"text": "Understanding Calorie Intake for Weight Loss", "label": "health_fitness"}
+{"text": "Resistance Band Exercises for Home Workouts", "label": "health_fitness"}
+{"text": "Understanding Carbohydrates and Fiber Intake", "label": "health_fitness"}
+{"text": "Exercise Routine for Improving Flexibility", "label": "health_fitness"}
+{"text": "Understanding Protein Requirements for Athletes", "label": "health_fitness"}
+{"text": "Mindfulness and Meditation for Stress Relief", "label": "health_fitness"}
+{"text": "Introduction to Cycling for Cardio Workouts", "label": "health_fitness"}
+{"text": "Benefits of Strength Training for Seniors", "label": "health_fitness"}
+{"text": "Understanding Hydration for Athletes and Non-Athletes", "label": "health_fitness"}
+{"text": "High-Intensity Exercise for Improving Insulin Sensitivity", "label": "health_fitness"}
+{"text": "Workout Routine for Improving Upper Body Strength", "label": "health_fitness"}
+{"text": "Introduction to Dance-Based Workouts for Fun", "label": "health_fitness"}
+{"text": "Understanding Healthy Eating Habits for Children", "label": "health_fitness"}
+{"text": "Creating a Home Gym for Convenience", "label": "health_fitness"}
+{"text": "Exercise Routine for Improving Lower Body Strength", "label": "health_fitness"}
+{"text": "Benefits of Foam Rolling for Muscle Recovery", "label": "health_fitness"}
+{"text": "Understanding Sleep and Exercise Connection", "label": "health_fitness"}
+{"text": "High-Intensity Interval Training for Weight Loss", "label": "health_fitness"}
+{"text": "Nutrition Planning for Vegans and Vegetarians", "label": "health_fitness"}
+{"text": "Introduction to Martial Arts for Fitness", "label": "health_fitness"}
+{"text": "Benefits of Group Fitness Classes for Motivation", "label": "health_fitness"}
+{"text": "Understanding Core Strength for Back Pain Relief", "label": "health_fitness"}
+{"text": "Exercise Routine for Improving Balance and Coordination", "label": "health_fitness"}
+{"text": "Understanding Your Metabolism for Weight Management", "label": "health_fitness"}
+{"text": "Introduction to Strength Training for Beginners", "label": "health_fitness"}
+{"text": "Yoga for Back Pain Relief and Flexibility", "label": "health_fitness"}
+{"text": "Building a Balanced Diet for Optimal Health", "label": "health_fitness"}
+{"text": "Understanding Stress and Its Impact on Fitness", "label": "health_fitness"}
+{"text": "Getting Started with Mindfulness for Fitness", "label": "health_fitness"}
+{"text": "Incorporating Cardio into Your Daily Routine", "label": "health_fitness"}
+{"text": "Developing a Consistent Morning Exercise Routine", "label": "health_fitness"}
+{"text": "Introduction to HIIT (High-Intensity Interval Training)", "label": "health_fitness"}
+{"text": "Getting Started with Walking for Fitness", "label": "health_fitness"}
+{"text": "Introduction to Pilates for Core Strength", "label": "health_fitness"}
+{"text": "Understanding the Importance of Rest and Recovery", "label": "health_fitness"}
+{"text": "Tips for Staying Motivated with Your Fitness Goals", "label": "health_fitness"}
+{"text": "Introduction to Rowing for Full-Body Exercise", "label": "health_fitness"}
+{"text": "Understanding the Benefits of Sleep for Fitness", "label": "health_fitness"}
+{"text": "Incorporating Dance into Your Fitness Routine", "label": "health_fitness"}
+{"text": "Understanding the Importance of Stretching for Flexibility", "label": "health_fitness"}
+{"text": "Getting Started with Kayaking for Fitness", "label": "health_fitness"}
+{"text": "Introduction to Bodyweight Exercises for Fitness", "label": "health_fitness"}
+{"text": "Understanding the Benefits of Outdoor Exercise", "label": "health_fitness"}
+{"text": "Introduction to Tabata for High-Intensity Workouts", "label": "health_fitness"}
+{"text": "Creating a Healthy Relationship with Food and Exercise", "label": "health_fitness"}
+{"text": "Understanding the Importance of Sun Protection for Fitness", "label": "health_fitness"}
+{"text": "Incorporating Jumping Rope into Your Fitness Routine", "label": "health_fitness"}
+{"text": "Introduction to Acupuncture for Injury Recovery", "label": "health_fitness"}
+{"text": "Understanding the Benefits of Group Fitness Classes", "label": "health_fitness"}
+{"text": "Creating a Fitness Plan for Specific Goals", "label": "health_fitness"}
+{"text": "Understanding the Importance of Nutrition for Fitness", "label": "health_fitness"}
+{"text": "Introduction to Swimming for Cardiovascular Fitness", "label": "health_fitness"}
+{"text": "Incorporating Meditation into Your Fitness Routine", "label": "health_fitness"}
+{"text": "Understanding the Benefits of Resistance Band Exercises", "label": "health_fitness"}
+{"text": "Understanding Your Body's Response to Exercise", "label": "health_fitness"}
+{"text": "Creating a Home Workout Routine", "label": "health_fitness"}
+{"text": "Benefits of Cardiovascular Exercise on Health", "label": "health_fitness"}
+{"text": "Introduction to Resistance Training Exercises", "label": "health_fitness"}
+{"text": "Improving Muscular Flexibility and Mobility Exercises", "label": "health_fitness"}
+{"text": "Nutrition for Athletes and Healthy Performance", "label": "health_fitness"}
+{"text": "Stress Management Techniques for Fitness Success", "label": "health_fitness"}
+{"text": "Mindful Eating Habits for Weight Management", "label": "health_fitness"}
+{"text": "Understanding Sleep Patterns and Exercise Schedules", "label": "health_fitness"}
+{"text": "Essential Vitamins and Minerals for Exercise", "label": "health_fitness"}
+{"text": "Effective Communication in a Fitness Setting", "label": "health_fitness"}
+{"text": "Setting Realistic Fitness and Health Goals", "label": "health_fitness"}
+{"text": "Yoga for Flexibility and Balance Improvement", "label": "health_fitness"}
+{"text": "Understanding Injury Prevention Strategies and Tips", "label": "health_fitness"}
+{"text": "Understanding Different Types of Fitness Training", "label": "health_fitness"}
+{"text": "The Importance of Hydration for Athletic Performance", "label": "health_fitness"}
+{"text": "Basic First Aid for Fitness Injuries", "label": "health_fitness"}
+{"text": "How to Choose the Right Exercise Equipment", "label": "health_fitness"}
+{"text": "Calorie Burning Exercises for Weight Loss", "label": "health_fitness"}
+{"text": "Creating a Balanced Fitness and Workout Schedule", "label": "health_fitness"}
+{"text": "Understanding How to Use Fitness Technology", "label": "health_fitness"}
+{"text": "Group Fitness Class Etiquette and Participation", "label": "health_fitness"}
+{"text": "Introduction to Mindfulness in Fitness Training", "label": "health_fitness"}
+{"text": "How to Make Healthy Eating Simple and Fun", "label": "health_fitness"}
+{"text": "Using Visualization Techniques for Fitness Success", "label": "health_fitness"}
+{"text": "Essential Skills for a Personal Trainer", "label": "health_fitness"}
+{"text": "Basic Anatomy for Fitness and Exercise", "label": "health_fitness"}
+{"text": "Understanding and Managing Chronic Health Conditions", "label": "health_fitness"}
+{"text": "How to Create a Fitness Budget and Save", "label": "health_fitness"}
+{"text": "Nutrition for Fitness: Macronutrients and More", "label": "health_fitness"}
+{"text": "Using Progress Tracking in Fitness Training", "label": "health_fitness"}
+{"text": "Understanding and Managing Mental Health for Fitness", "label": "health_fitness"}
+{"text": "Understanding How to Use Music in Fitness", "label": "health_fitness"}
+{"text": "Effective Warm-up and Cool-down Exercises", "label": "health_fitness"}
+{"text": "How to Make Fitness a Habit for Life", "label": "health_fitness"}
+{"text": "Creating a Home Gym and Workout Space", "label": "health_fitness"}
+{"text": "Introduction to Sports Nutrition and Performance", "label": "health_fitness"}
+{"text": "Introduction to Nutrition and Meal Planning", "label": "health_fitness"}
+{"text": "Understanding Body Mass Index (BMI) and Weight Management", "label": "health_fitness"}
+{"text": "Creating a Safe and Effective Workout Routine", "label": "health_fitness"}
+{"text": "Understanding Anatomy and Physiology for Fitness", "label": "health_fitness"}
+{"text": "The Benefits of High-Intensity Interval Training (HIIT)", "label": "health_fitness"}
+{"text": "Mind-Body Connection and Stress Reduction Techniques", "label": "health_fitness"}
+{"text": "Building a Home Gym on a Budget", "label": "health_fitness"}
+{"text": "Healthy Eating Habits for Athletes", "label": "health_fitness"}
+{"text": "Developing a Morning Routine for Fitness", "label": "health_fitness"}
+{"text": "Understanding the Benefits of Strength Training", "label": "health_fitness"}
+{"text": "Getting Started with Yoga for Beginners", "label": "health_fitness"}
+{"text": "How to Use Wearable Fitness Trackers Effectively", "label": "health_fitness"}
+{"text": "Healthy Snacking Strategies for Fitness Goals", "label": "health_fitness"}
+{"text": "Understanding the Importance of Hydration for Athletes", "label": "health_fitness"}
+{"text": "Getting Fit with Bodyweight Exercises", "label": "health_fitness"}
+{"text": "The Importance of Sleep for Fitness Recovery", "label": "health_fitness"}
+{"text": "Creating a Workout Schedule with Realistic Goals", "label": "health_fitness"}
+{"text": "Staying Motivated with Fitness Accountability", "label": "health_fitness"}
+{"text": "Making Healthy Choices at Restaurants and Cafes", "label": "health_fitness"}
+{"text": "Developing a Fitness Plan for Busy Schedules", "label": "health_fitness"}
+{"text": "Understanding the Benefits of Flexibility and Stretching", "label": "health_fitness"}
+{"text": "Healthy Eating for Specific Dietary Needs", "label": "health_fitness"}
+{"text": "Understanding the Benefits of Cardiovascular Exercise", "label": "health_fitness"}
+{"text": "Creating a Fitness Community for Support", "label": "health_fitness"}
+{"text": "Making Healthy Changes for Long-Term Success", "label": "health_fitness"}
+{"text": "Understanding the Benefits of Outdoor Fitness", "label": "health_fitness"}
+{"text": "Getting Fit with Dance-Based Workouts", "label": "health_fitness"}
+{"text": "Healthy Habits for Weight Loss and Maintenance", "label": "health_fitness"}
+{"text": "Developing a Self-Care Routine for Fitness", "label": "health_fitness"}
+{"text": "Getting Started with Pilates for Core Strength", "label": "health_fitness"}
+{"text": "Understanding the Basics of Nutrition for Health Fitness", "label": "health_fitness"}
+{"text": "Designing a Well-Rounded Workout Plan for Beginners", "label": "health_fitness"}
+{"text": "Introduction to Strength Training for Weight Loss", "label": "health_fitness"}
+{"text": "Cardiovascular Endurance Exercises for Improved Athletic Performance", "label": "health_fitness"}
+{"text": "How to Properly Warm Up and Cool Down", "label": "health_fitness"}
+{"text": "Understanding the Importance of Flexibility and Mobility", "label": "health_fitness"}
+{"text": "Incorporating Mindfulness into Your Fitness Routine", "label": "health_fitness"}
+{"text": "The Role of Rest and Recovery in Fitness", "label": "health_fitness"}
+{"text": "Understanding Different Types of Yoga for Fitness", "label": "health_fitness"}
+{"text": "Creating a Balanced Diet for Optimal Health", "label": "health_fitness"}
+{"text": "The Benefits of Swimming for Cardiovascular Fitness", "label": "health_fitness"}
+{"text": "Understanding the Impact of Stress on Fitness", "label": "health_fitness"}
+{"text": "The Importance of Hydration for Physical Performance", "label": "health_fitness"}
+{"text": "Introduction to Plyometric Exercises for Explosive Power", "label": "health_fitness"}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WayFound</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<div class="wrap">
+
+  <div class="brand">
+    <span class="dot"></span>
+    <small>WAYFOUND</small>
+  </div>
+
+  <h1>Find your <em>way</em><br>through anything.</h1>
+  <p class="sub">Type any topic and get a thoughtfully designed nine-session course — built for curious minds.</p>
+
+  <form id="form">
+    <input id="topic" placeholder="What do you want to learn?" required>
+    <button id="go">Generate</button>
+  </form>
+
+  <p id="status"></p>
+  <div id="out"></div>
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
